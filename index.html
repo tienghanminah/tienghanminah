@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='8' y='8' width='84' height='84' rx='20' fill='%23ffeaa3' stroke='%2354418a' stroke-width='6'/%3E%3Ccircle cx='36' cy='40' r='7' fill='%2354418a'/%3E%3Ccircle cx='64' cy='40' r='7' fill='%2354418a'/%3E%3Cpath d='M34 60q16 16 32 0' fill='none' stroke='%2354418a' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Jua&family=Noto+Sans+KR:wght@400;500;700;800&family=Nunito:wght@400;600;700;800&display=swap">
 <style>
-:root{--m0:#fffdff;--m1:#3b2a6b;--m2:#6f6296;--m3:#e4daff;--m4:#f6f0ff;--m5:#fff;--m6:#7747cf;--m7:#cdb8ff;--m8:#1d6b50;--m9:#dbf7ea;--m10:#a83a69;--m11:#ffe6ef;--m12:transparent;--m13:#ffe9a3;--m14:#efe5ff;--m15:#d3bffb;--m16:#fff;--m17:#5b35b0;--m18:#54418a;--m19:#fff4cf;}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--m0:#211a3d;--m1:#f3edff;--m2:#c2b6e4;--m3:#493c78;--m4:#2d2450;--m5:#2a2149;--m6:#d0bcff;--m7:#cdb8ff;--m8:#a5ecd0;--m9:#234a41;--m10:#ffbdd5;--m11:#552b48;--m12:#e9dfff;--m13:#d9c178;--m14:#2d2450;--m15:#54418a;--m16:#3a2f66;--m17:#e6dcff;--m18:#e6dcff;--m19:#443b2a;}}:root[data-theme=dark]{--m0:#211a3d;--m1:#f3edff;--m2:#c2b6e4;--m3:#493c78;--m4:#2d2450;--m5:#2a2149;--m6:#d0bcff;--m7:#cdb8ff;--m8:#a5ecd0;--m9:#234a41;--m10:#ffbdd5;--m11:#552b48;--m12:#e9dfff;--m13:#d9c178;--m14:#2d2450;--m15:#54418a;--m16:#3a2f66;--m17:#e6dcff;--m18:#e6dcff;--m19:#443b2a;}
+:root{--m0:#fffdff;--m1:#3b2a6b;--m2:#6f6296;--m3:#e4daff;--m4:#f6f0ff;--m5:#fff;--m6:#7747cf;--m7:#cdb8ff;--m8:#1d6b50;--m9:#dbf7ea;--m10:#a83a69;--m11:#ffe6ef;--m12:transparent;--m13:#e6dbff;--m14:#fff;--m15:#ffe9a3;--m16:#efe5ff;--m17:#d3bffb;--m18:#fff;--m19:#5b35b0;--m20:#54418a;--m21:#fff4cf;}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--m0:#211a3d;--m1:#f3edff;--m2:#c2b6e4;--m3:#493c78;--m4:#2d2450;--m5:#2a2149;--m6:#d0bcff;--m7:#cdb8ff;--m8:#a5ecd0;--m9:#234a41;--m10:#ffbdd5;--m11:#552b48;--m12:#e9dfff;--m13:#43366e;--m14:#8f7fc9;--m15:#d9c178;--m16:#2d2450;--m17:#54418a;--m18:#3a2f66;--m19:#e6dcff;--m20:#e6dcff;--m21:#443b2a;}}:root[data-theme=dark]{--m0:#211a3d;--m1:#f3edff;--m2:#c2b6e4;--m3:#493c78;--m4:#2d2450;--m5:#2a2149;--m6:#d0bcff;--m7:#cdb8ff;--m8:#a5ecd0;--m9:#234a41;--m10:#ffbdd5;--m11:#552b48;--m12:#e9dfff;--m13:#43366e;--m14:#8f7fc9;--m15:#d9c178;--m16:#2d2450;--m17:#54418a;--m18:#3a2f66;--m19:#e6dcff;--m20:#e6dcff;--m21:#443b2a;}
 :root{color-scheme:light dark;--bg:var(--m0);--ink:var(--m1);--dim:var(--m2);--line:var(--m3);--soft:var(--m4);--card:var(--m5);--o:#d9c8ff;--ot:var(--m6);--y:#ffe9a3;--navy:var(--m7);--tx:#3b2a6b;--good:var(--m8);--goodb:var(--m9);--bad:var(--m10);--badb:var(--m11);--hd:"Baloo 2","Jua","Nunito",sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
@@ -58,21 +58,39 @@ input[type=text],input[type=search]{min-height:46px;border:1px solid var(--line)
 .les{display:grid;gap:10px}.les button{text-align:left;padding:12px 16px;border-radius:20px;background:var(--soft);border-color:transparent;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:2px 8px}.les button:hover{border-color:var(--ot)}
 .les b{grid-row:span 2;color:var(--ot);font-size:20px}.les small{color:var(--dim);font-size:14px;font-weight:400}
 .bar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:#ffb6d2;border-radius:9px}
-@media(max-width:700px){.unit{grid-template-columns:minmax(0,1fr)}}
+.bks .ics{width:38px;height:38px;flex:none;overflow:visible;transform-origin:50% 90%}.bks.few .ics{width:42px;height:42px}.bks button>svg:not(.ics){flex:none}.bks.few b{font-size:20px;white-space:nowrap}.ics.nhay{animation:inhay 1.1s ease-in-out infinite}.ics.lacb{animation:ilac 1.6s ease-in-out infinite alternate}.ics.bay{animation:ibay 1.9s ease-in-out infinite alternate}.ics.dap{animation:idap 1.3s ease-in-out infinite}
+@keyframes inhay{0%,to{transform:scale(1.08,.92)}45%{transform:translateY(-8px) scale(.95,1.05)}}@keyframes ilac{from{transform:rotate(-13deg)}to{transform:rotate(13deg)}}@keyframes ibay{from{transform:translateY(4px) rotate(-6deg)}to{transform:translateY(-7px) rotate(7deg)}}@keyframes idap{0%,60%,to{transform:none}20%{transform:scale(1.18) rotate(-7deg)}40%{transform:scale(1.08) rotate(7deg)}}
+.phao{position:fixed;inset:0;z-index:40;pointer-events:none}.phao canvas{position:absolute;left:0;top:0;width:100%;height:100%}.phao b{position:absolute;left:50%;top:24%;background:#ffe9a3;color:#3b2a6b;border:4px solid #54418a;border-radius:26px;padding:8px 28px;font:400 clamp(34px,9vw,60px)/1.3 "Jua",sans-serif;white-space:nowrap;animation:pchu 3.600s cubic-bezier(.3,1.6,.5,1) both}@keyframes pchu{0%{transform:translateX(-50%) scale(0) rotate(-20deg);opacity:1}14%{transform:translateX(-50%) scale(1) rotate(-4deg)}50%{transform:translateX(-50%) scale(1.06) rotate(3deg)}85%{transform:translateX(-50%) scale(1) rotate(-3deg);opacity:1}to{transform:translateX(-50%) scale(.7);opacity:0}}
+@media(max-width:760px){.bks .ics{width:30px;height:30px}.bks.few .ics{width:32px;height:32px}.bks.few button>svg:not(.ics){width:44px}.bks button{padding:9px 3px 6px}.bks:not(.few) button>svg:not(.ics){width:min(44px,80%)}}
+.mts{overflow:visible}.mts .nh{transform-box:fill-box;transform-origin:50% 55%;animation:nhay2 5s linear var(--d,0s) infinite}@keyframes nhay2{0%,93%,to{transform:none}96%{transform:scaleY(.12)}}
+.bdo{--rd:var(--m13);--vd:var(--m14);list-style:none;margin:0 auto;padding:0;max-width:700px}.bdo>li{position:relative;display:grid;gap:14px;padding-bottom:100px;align-items:start}.bdo>li.tr{grid-template-columns:96px minmax(0,1fr)}.bdo>li.ph{grid-template-columns:minmax(0,1fr) 96px}.bdo>li.ph .tram{order:2}.bdo>li:last-child{padding-bottom:16px}
+.tram{position:relative;align-self:stretch}.tram::before{content:"";position:absolute;left:37px;width:22px;top:40px;bottom:-1px;background:repeating-linear-gradient(var(--vd) 0 9px,transparent 9px 20px) center/3px 100% no-repeat,var(--rd)}li:last-child>.tram::before{bottom:auto;height:0}
+.dg2{position:absolute;left:48px;width:calc(100% - 96px);bottom:0;height:100px;overflow:visible;pointer-events:none}.dg2 path{fill:none;stroke:var(--rd);stroke-width:22;vector-effect:non-scaling-stroke}.dg2 path+path{stroke:var(--vd);stroke-width:3;stroke-dasharray:9 11;animation:chay 1.1s linear infinite}@keyframes chay{to{stroke-dashoffset:-20}}.tram::before{animation:chay2 1.1s linear infinite}@keyframes chay2{to{background-position:center 20px,0 0}}
+.chu{position:absolute;z-index:1;min-height:0;width:50px;height:50px;padding:0;border:0;background:none;touch-action:manipulation}.chu:hover{border:0}.chu i{display:block;font:400 52px/50px "Jua","Noto Sans KR",sans-serif;color:var(--cc);text-shadow:2px 0 #54418a,-2px 0 #54418a,0 2px #54418a,0 -2px #54418a,1.500px 1.500px #54418a,-1.500px -1.500px #54418a,1.500px -1.500px #54418a,-1.500px 1.500px #54418a,0 4px #54418a;animation:lacch 1.8s ease-in-out infinite alternate}.chu.k1 i{animation-delay:-.9s;animation-duration:2.300s}.chu:active i{animation:xoayc .5s ease-out}
+.tr>.k0{left:18%;bottom:-2px}.tr>.k1{right:18%;bottom:48px}.ph>.k0{right:18%;bottom:-2px}.ph>.k1{left:18%;bottom:48px}.v0{--cc:#ffc4db}.v1{--cc:#ffeaa3}.v2{--cc:#bff2dc}.v3{--cc:#c2e3ff}.v4{--cc:#d9c8ff}
+@keyframes lacch{from{transform:translateY(3px) rotate(-10deg)}to{transform:translateY(-6px) rotate(10deg)}}@keyframes xoayc{50%{transform:translateY(-16px) rotate(200deg) scale(1.3)}to{transform:rotate(360deg)}}
+.lan2{position:absolute;z-index:1;left:48px;width:calc(100% - 96px);bottom:0;height:100px;pointer-events:none}.lan2 svg{position:absolute;left:0;top:0;width:34px;height:36px;margin:-26px 0 0 -17px;animation:lan 4.500s linear infinite}.ph .lan2{transform:scaleX(-1)}@keyframes lan{0%{left:0;top:0;opacity:0}8%{left:0.0%;top:0.0%;opacity:1}16%{left:2.8%;top:16.2%;opacity:1}24%{left:10.4%;top:28.3%;opacity:1}32%{left:21.6%;top:37.2%;opacity:1}40%{left:35.2%;top:44.1%;opacity:1}48%{left:50.0%;top:50.0%;opacity:1}56%{left:64.8%;top:55.9%;opacity:1}64%{left:78.4%;top:62.8%;opacity:1}72%{left:89.6%;top:71.7%;opacity:1}80%{left:97.2%;top:83.8%;opacity:1}88%{left:100.0%;top:100.0%;opacity:1}100%{left:100%;top:100%;opacity:0}}@media(prefers-reduced-motion:reduce){.lan2{display:none}}
+.nut{position:relative;z-index:1;width:96px;height:96px;padding:7px;border:0;border-radius:50%;background:conic-gradient(#6fcfa4 var(--p),var(--m13) 0);box-shadow:0 5px 0 #0000001a}.nut:hover span{transform:rotate(-5deg) scale(1.05)}.nut span{width:100%;height:100%;border-radius:50%;border:3px solid #54418a;display:grid;place-content:center;justify-items:center;color:#3b2a6b;transition:transform .15s;background:var(--mc)}.nut b{font:800 26px/1 var(--hd)}.nut svg{width:42px;height:21px;margin-top:2px}
+.bdo .mz0{--mc:#d9c8ff}.bdo .mz1{--mc:#ffc4db}.bdo .mz2{--mc:#ffeaa3}.bdo .mz3{--mc:#bff2dc}.bdo .mz4{--mc:#c2e3ff}.bdo .khoa .nut{filter:grayscale(.7);opacity:.6;cursor:not-allowed}.bdo .khoa .nut:hover span{transform:none}.bdo .khoa .bk{opacity:.72}
+.sao{position:absolute;z-index:2;right:-6px;top:-8px;width:38px;height:38px;pointer-events:none}
+.day{position:absolute;z-index:2;left:22px;top:92px;width:52px;pointer-events:none;animation:hop .9s ease-in-out infinite alternate;--h:-7px}.day svg{width:52px;height:57px;display:block}.day em{position:absolute;left:50%;top:54px;transform:translateX(-50%);background:#fff;color:#3b2a6b;border:2px solid #54418a;border-radius:12px;padding:1px 9px;font:400 15px/1.4 "Jua",sans-serif;white-space:nowrap}@keyframes hop2{to{transform:translateY(-7px)}}.day{animation-name:hop2}
+.bk{background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:24px;padding:14px;min-height:96px}.bdo>li:has(.day) .bk{border-color:#b394f5;min-height:172px}.bk h2{font-size:20px;line-height:1.3;margin-bottom:10px}.bk h2 small{display:block;font:400 16px/1.4 "Nunito",sans-serif;color:var(--dim)}.bk>button{margin-top:10px}
+.bdk{text-align:center;margin-block:6px 14px}.bdk b{display:inline-block;background:#ffe9a3;color:#3b2a6b;border:3px solid #54418a;border-radius:16px;padding:4px 20px;font:400 21px/1.4 "Jua",sans-serif;transform:rotate(-3deg)}.bdk.cuoi{margin-top:18px}.bdk span{display:flex;justify-content:center;gap:4px;margin-top:8px}.bdk svg{width:60px;height:66px}
+@media(max-width:640px){.bdo>li{gap:10px}.bdo>li.tr{grid-template-columns:78px minmax(0,1fr)}.bdo>li.ph{grid-template-columns:minmax(0,1fr) 78px}.nut{width:78px;height:78px;padding:6px}.nut b{font-size:22px}.nut svg{width:34px;height:17px}.tram::before{left:28px}.dg2,.lan2{left:39px;width:calc(100% - 78px)}.day{left:13px;top:74px}.bk{padding:12px}.bk .les button{grid-template-columns:minmax(0,1fr);padding:10px 12px}.bk .les b{grid-row:auto}}
 </style>
 <main class="w">
 
 <style>
 #home h2.t{font-size:clamp(24px,3.4vw,34px);line-height:1.15;font-weight:800;margin-block:18px 16px}
 .shelf{margin-bottom:34px}.shelf .hd{display:flex;gap:10px 20px;align-items:end;flex-wrap:wrap;margin-bottom:16px}.shelf h3{font-size:24px;line-height:1.25}.shelf .hd p{color:var(--dim)}.shelf .hd button{margin-left:auto}
-.bks{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 8px;align-items:end;background:linear-gradient(var(--m4) calc(100% - 14px),var(--m13) 0);border-radius:12px 12px 4px 4px;padding:26px 16px 14px}
+.bks{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 8px;align-items:end;background:linear-gradient(var(--m4) calc(100% - 14px),var(--m15) 0);border-radius:12px 12px 4px 4px;padding:26px 16px 14px}
 .bks button{position:relative;height:150px;border:0;border-radius:12px 12px 0 0;color:var(--tx);padding:12px 4px 10px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;box-shadow:inset 7px 0 #3b2a6b1c;transition:transform .15s}
 .bks button:hover{transform:translateY(-8px)}.bks b{font-size:clamp(20px,2.4vw,28px);font-weight:800;line-height:1}.bks svg{width:min(60px,80%)}.bks small{font-size:13px;font-weight:500;text-align:center;line-height:1.2}
 .c0{background:#d3c0ff}.c1{background:#ffc6dc}.c2{background:#bcdcff}.bks .alt{height:138px;filter:brightness(1.05)}
 .bks.few{grid-template-columns:repeat(auto-fill,minmax(130px,170px));gap:0 14px}.bks.few b{font-size:22px;text-align:center}@media(min-width:761px){.bks.few:has(:nth-child(5)){grid-template-columns:repeat(6,minmax(0,170px))}}
 .lv{display:grid;grid-template-columns:repeat(3,1fr);color:var(--dim);font-size:14px;padding:6px 16px;text-align:center}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;margin:0;padding:0}.steps li{background:var(--soft);border-radius:22px;padding:14px 18px 18px}.steps svg{width:76px;height:84px;display:block;margin-bottom:6px}.steps b{display:block;font-size:21px;line-height:1.2;margin-bottom:4px}
-@media(max-width:760px){.bks{grid-template-columns:repeat(6,minmax(0,1fr));gap:0 6px;padding:20px 10px 14px;background:linear-gradient(var(--m13),var(--m13)) 0 139px/100% 12px no-repeat,linear-gradient(var(--m4) calc(100% - 14px),var(--m13) 0)}.bks button{height:118px}.bks .alt{height:108px}.bks button:nth-child(n+7){margin-top:32px}.bks.few{grid-template-columns:1fr 1fr;background:linear-gradient(var(--m4) calc(100% - 14px),var(--m13) 0)}.bks.few:has(:nth-child(3)){background:linear-gradient(var(--m13),var(--m13)) 0 139px/100% 12px no-repeat,linear-gradient(var(--m13),var(--m13)) 0 289px/100% 12px no-repeat,linear-gradient(var(--m4) calc(100% - 14px),var(--m13) 0)}.bks.few button:nth-child(n+3){margin-top:32px}.lv{display:none}.bks small{font-size:0}.steps{grid-template-columns:1fr 1fr}.shelf .hd button{margin-left:0}}
+@media(max-width:760px){.bks{grid-template-columns:repeat(6,minmax(0,1fr));gap:0 6px;padding:20px 10px 14px;background:linear-gradient(var(--m15),var(--m15)) 0 139px/100% 12px no-repeat,linear-gradient(var(--m4) calc(100% - 14px),var(--m15) 0)}.bks button{height:118px}.bks .alt{height:108px}.bks button:nth-child(n+7){margin-top:32px}.bks.few{grid-template-columns:1fr 1fr;background:linear-gradient(var(--m4) calc(100% - 14px),var(--m15) 0)}.bks.few:has(:nth-child(3)){background:linear-gradient(var(--m15),var(--m15)) 0 139px/100% 12px no-repeat,linear-gradient(var(--m15),var(--m15)) 0 289px/100% 12px no-repeat,linear-gradient(var(--m4) calc(100% - 14px),var(--m15) 0)}.bks.few button:nth-child(n+3){margin-top:32px}.lv{display:none}.bks small{font-size:0}.steps{grid-template-columns:1fr 1fr}.shelf .hd button{margin-left:0}}
 </style>
 <section id="cho"><p class="row">Đang tải…</p></section><section id="cua" hidden><div class="hn1"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-o"/></svg><div><small>Câu tiếng Hàn hôm nay</small><p lang="ko" id="hnk"></p><p id="hnv"></p></div></div><div id="hnc"></div></section><section id="home" hidden></section><section id="co" hidden></section><template id="cach"><h2 class="t">Cách ôn một bài cho nhớ lâu</h2><ol class="steps"><li><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-g"/></svg><b>Đọc danh sách</b>Xem từ, phiên âm và nghĩa. Bấm Che nghĩa để tự kiểm tra.</li><li><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-o"/></svg><b>Lật thẻ</b>Từ chưa thuộc sẽ quay lại cho đến khi em nhớ.</li><li><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-s"/></svg><b>Làm bài</b>Trắc nghiệm, ghép đôi, gõ từ, sắp xếp câu, bài tập ngữ pháp. Cuối cùng làm Kiểm tra, sai là về câu 1.</li><li><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-n"/></svg><b>Ôn từ sai</b>Từ làm sai tự vào mục Chưa thuộc. Hôm sau mở lại để ôn.</li></ol></template>
 <style>
@@ -107,7 +125,10 @@ mark{background:none;color:var(--ot);font-weight:700}
 #kinds,#modes{scroll-margin-top:92px}.tbt{font-size:22px;line-height:1.3;margin:16px 0 8px}.pbt{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr))}.pbt li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;background:var(--soft);border-radius:20px;padding:14px 16px;align-content:start}.pbt li p{font-size:18px;font-weight:700;line-height:1.45}.pbt li small{color:var(--dim);font-size:15px}.pbt .ng{display:block;grid-column:1/-1;background:none;padding:10px 0 0;color:var(--dim)}.pbt .ng b{font-size:19px;color:var(--ink)}.so{width:36px;height:36px;border-radius:50%;background:#cdb8ff;color:#3b2a6b;display:grid;place-content:center;font-weight:800;font-size:15px}.so.x{background:var(--badb);color:var(--bad)}.pbt .dg{margin:8px 0 0}.pbt button{margin-top:10px}.dm2{margin-top:8px}.pbt li .ew{font-size:16px;font-weight:400;color:var(--bad)}.pbt li .da2{font-size:18px;font-weight:400;color:var(--good)}.da2 span{font-size:16px}.da2 mark{color:inherit;text-decoration:underline;text-underline-offset:4px}.da2 .spk{margin:0 0 0 4px}
 .nopb{position:sticky;bottom:0;background:var(--bg);border-top:2px solid var(--line);margin-top:16px;padding-block:8px;z-index:2}.nopb .row{margin-block:4px}.nopb .fb{margin:4px 0}#nopbt{min-width:130px}
 .mo2{color:var(--dim);margin-bottom:8px}.ask.dc p{font-size:clamp(19px,3.6vw,25px);font-weight:700;line-height:1.35}.dg{flex-wrap:nowrap;margin-block:10px 0}.dg b{flex:none}.dm+.dm{margin-top:8px}.dm mark{text-decoration:underline;text-underline-offset:4px}.li.tq2{grid-template-columns:1fr 1fr}.fb.cl{background:var(--soft)}@media(max-width:640px){.li.tq2{grid-template-columns:1fr}}
-.ask .cv{font-size:clamp(20px,3.8vw,28px)}.ask .gy{font-size:18px;letter-spacing:1px;color:var(--ink)}.gio{display:flex;align-items:center;gap:12px;margin-bottom:14px}.gio b{min-width:5.2em;font-size:18px;color:var(--ot)}.gio span{flex:1;height:12px;border-radius:9px;background:var(--line);overflow:hidden}.gio i{display:block;height:100%;background:#a9dcc8;border-radius:9px}.gio.gap b{color:var(--bad)}.gio.gap i{background:#ff9dbf}
+.vui{position:fixed;top:0;right:10px;z-index:30;pointer-events:none;display:flex;align-items:center;gap:6px;padding-top:6px}.vui svg{width:84px;height:92px;flex:none}.vui b{background:#fff;color:#3b2a6b;border:3px solid #54418a;border-radius:20px 20px 4px 20px;padding:6px 14px;font:800 19px/1.3 "Jua","Baloo 2",sans-serif;white-space:nowrap;animation:vbong .3s cubic-bezier(.3,1.8,.5,1) both}.vui i{position:absolute;right:38px;top:44px;font-style:normal;font-size:20px;line-height:1;animation:vbay .95s ease-out both}.vui.to i{font-size:26px;animation-duration:1.5s}.vui.to b{background:#ffe9a3;font-size:21px}.vui.dung svg{animation:vnhay .42s ease-in-out 3}.vui.sai b{border-color:#c9648f;background:#ffe6ef}.vui.sai svg{animation:vlac .18s linear 5}.vui.sai i{right:4px;top:6px;animation:vroi 1s ease-in both}.lac{animation:vlac2 .4s linear}
+@keyframes vbong{from{transform:scale(0)}}@keyframes vbay{0%{transform:scale(.2)}25%{opacity:1}to{transform:translate(var(--x),var(--y)) rotate(200deg);opacity:0}}@keyframes vnhay{0%,to{transform:none}30%{transform:translateY(-12px) rotate(-9deg) scale(1.06,.96)}65%{transform:translateY(3px) rotate(8deg) scale(.96,1.05)}}@keyframes vlac{25%{transform:translateX(-6px) rotate(-5deg)}75%{transform:translateX(6px) rotate(5deg)}}@keyframes vroi{to{transform:translateY(46px);opacity:0}}@keyframes vlac2{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+@media(max-width:640px){.vui svg{width:66px;height:72px}.vui b{font-size:17px;padding:5px 12px}.vui i{right:30px;top:34px}}
+body:has(#gio) #modes{display:none!important}.ask .cv{font-size:clamp(20px,3.8vw,28px)}.ask .gy{font-size:18px;letter-spacing:1px;color:var(--ink)}.gio{display:flex;align-items:center;gap:12px;margin-bottom:14px}.gio b{min-width:5.2em;font-size:18px;color:var(--ot)}.gio span{flex:1;height:12px;border-radius:9px;background:var(--line);overflow:hidden}.gio i{display:block;height:100%;background:#a9dcc8;border-radius:9px}.gio.gap b{color:var(--bad)}.gio.gap i{background:#ff9dbf}
 .big{font-size:64px;font-weight:800;line-height:1.1;color:var(--ot)}
 footer{border-top:1px solid var(--line);color:var(--dim);padding-block:18px;font-size:14px}
 </style>
@@ -172,6 +193,143 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
   };
   const pl = (t) => t.replace(/[‹›]/g, ""), hl = (t) => esc(t).replace(/‹/g, "<mark>").replace(/›/g, "</mark>"), gap = (t) => esc(t).replace(/‹.*?›/g, "<mark>____</mark>");
   const spk = (t) => `<button class="ic spk" data-say="${esc(t)}" aria-label="Nghe phát âm">Nghe</button>`;
+  const MATS = (() => {
+    const N = "#3b2a6b", T = "#54418a", l = (d, w = 3.2) => `<path d="${d}" fill="none" stroke="${N}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`, m = (x, y = 12, dx = 2, dy = 1, r = 9) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${x + dx}" cy="${y + dy}" r="${r / 2}" fill="${T}"/>`, to = (x) => `<circle cx="${x}" cy="12" r="9" fill="${N}"/><circle cx="${x + 3}" cy="8.500" r="3.200" fill="#fff"/><circle cx="${x - 3}" cy="15.500" r="1.700" fill="#fff"/>`, ma = '<g fill="#ff7fae" opacity=".7"><ellipse cx="6" cy="22" rx="5" ry="3"/><ellipse cx="54" cy="22" rx="5" ry="3"/></g>', tim = (x) => `<path d="M${x} 20C${x - 14} 11 ${x - 7} 1 ${x} 7c7-6 14 4 0 13z" fill="#ff5c93"/>`, sao = (x) => `<path d="M${x} 2l3 6.500 7 .8-5.200 4.700 1.500 7L${x} 17.500 ${x - 6.3} 21l1.500-7L${x - 10} 9.300l7-.8z" fill="#ffc93c" stroke="${N}" stroke-width="1.500" stroke-linejoin="round"/>`, cuoi = l("M24 22q6 7 12 0"), ha = '<path d="M22 20h16q-1 9-8 9t-8-9z" fill="#9a3f6b" stroke="#3b2a6b" stroke-width="2.200" stroke-linejoin="round"/><path d="M26 27q4-3 8 0-4 3-8 0z" fill="#ff9dbf"/>', g = (x) => `<g class="nh">${x}</g>`;
+    return [
+      g(m(18) + m(42)) + cuoi,
+      g(l("M10 15q8-11 16 0M34 15q8-11 16 0")) + ma + ha,
+      g(m(18)) + l("M35 13q7-6 14 0") + cuoi + ma,
+      g(to(18) + to(42)) + l("M26 23q4 4 8 0"),
+      g(l("M11 7l12 5-12 5M49 7l-12 5 12 5")) + l("M23 24q3.500-5 7 0t7 0", 2.8) + ma,
+      g(to(18) + to(42)) + l("M23 21q3.500 6 7 0 3.500 6 7 0", 2.8) + ma,
+      tim(18) + tim(42) + ha,
+      g(m(18, 12, 0, -3) + m(42, 12, 0, -3)) + '<path d="M24 21h12v3q0 5-6 5t-6-5z" fill="#ff9dbf" stroke="#3b2a6b" stroke-width="2.200"/>',
+      g(m(18, 12, 0, 0, 8) + m(42, 12, 0, 0, 8)) + '<ellipse cx="30" cy="24" rx="4" ry="5" fill="#9a3f6b" stroke="#3b2a6b" stroke-width="2"/>',
+      g(l("M10 11q8 8 16 0M34 11q8 8 16 0")) + l("M12 15l-3 3M18 17v4M48 15l3 3M42 17v4", 2) + ma + l("M27 23q3 3 6 0"),
+      sao(18) + sao(42) + l("M23 24q7 7 14 0"),
+      '<g class="nh"><path d="M6 6h22v6q0 8-11 8T6 12zM32 6h22v6q0 8-11 8T32 12z" fill="#3b2a6b"/><path d="M4 6h52" stroke="#3b2a6b" stroke-width="3"/><path d="M11 9l5 6M37 9l5 6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g>' + l("M25 25q7 3 11-2"),
+      g(m(18, 12, -3, 1) + m(42, 12, -3, 1)) + l("M9 1q7-3 13 1M38 2q6-4 13-1", 2.4) + l("M27 24h7"),
+      g(m(18, 12, 2, 2, 7) + m(42, 12, 2, 2, 7)) + '<g fill="none" stroke="#3b2a6b" stroke-width="2.600"><circle cx="18" cy="12" r="11"/><circle cx="42" cy="12" r="11"/><path d="M29 12h2"/></g>' + l("M25 26q5 3 10 0", 2.6),
+      g(l("M10 15q8-11 16 0M34 15q8-11 16 0")) + l("M23 22q3.500 6 7 0 3.500 6 7 0", 2.8),
+      g(m(18) + m(42)) + '<path d="M8 11a10 10 0 0 1 20 0zM32 11a10 10 0 0 1 20 0z" fill="#a884f5"/>' + l("M26 24q4 3 8 0"),
+      g(m(18, 12, 2, 2) + m(42, 12, -2, 2)) + l("M8 1l14 5M52 1L38 6", 2.8) + ma + l("M25 26q5-6 10 0"),
+      g(to(18) + to(42)) + ha + ma,
+      g(m(18, 12, 3, -2) + m(42, 12, 3, -2)) + l("M22 21q8 6 16 0") + '<path d="M32 24q6-1 5 3-3 4-6 0z" fill="#ff7fae" stroke="#3b2a6b" stroke-width="1.800"/>',
+      g(l("M9 13h16M35 13h16")) + ma + '<path d="M25 21q3-2 5 0 2-2 5 0-1 6-5 7-4-1-5-7z" fill="#ff5c93"/>'
+    ];
+  })(), MATQ = ["1A", "1B", "2A", "2B", "3A", "3B", "4A", "4B", "5A", "5B", "6A", "6B", "thth1", "thth2", "thth3", "thth4", "thth5", "thth6", "topdoc", "topnghe"], matS = (i, ngu) => `<svg class="mts" viewBox="0 0 60 30" style="--d:-${(i * 1.3 % 5).toFixed(1)}s" aria-hidden="true">${ngu ? '<path d="M10 12q8 7 16 0M34 12q8 7 16 0M27 23h6" fill="none" stroke="#3b2a6b" stroke-width="3.5" stroke-linecap="round"/>' : MATS[(i % 20 + 20) % 20]}</svg>`;
+  const E2 = '<g fill="#54418a" stroke="none"><circle cx="X" cy="Y" r="2"/><circle cx="Z" cy="Y" r="2"/></g>', mt2 = (x, y, z) => E2.replace("X", x).replace(/Y/g, y).replace("Z", z);
+  const ICB = {
+    "1A": ["nhay", `<path d="M8 24c2-12 8-19 16-19s14 7 16 19l-5-4-5 5-6-5-6 5-5-5z" fill="#fff"/><path d="M8 27l5-4 5 5 6-5 6 5 5-5 5 4c0 10-7 16-16 16S8 37 8 27z" fill="#ffeaa3"/>` + mt2(19, 33, 29)],
+    "1B": ["nhay", `<circle cx="24" cy="26" r="16" fill="#ffe27a"/><path d="M24 10q-1-6 4-6M16 42v3M32 42v3M9 27q-5 0-5 5M39 27q5 0 5 5" fill="none"/><path d="M20 28h8l-4 5z" fill="#ffa95c"/>` + mt2(18, 23, 30)],
+    "2A": ["lacb", `<path d="M24 30V18" fill="none"/><path d="M24 19C12 20 9 12 10 6c9 0 14 4 14 13zM24 17c0-8 5-12 14-12 1 7-4 13-14 12z" fill="#9fe3b8"/><path d="M11 29h26l-3 15H14z" fill="#ffc09a"/>` + mt2(20, 36, 28)],
+    "2B": ["lacb", `<path d="M24 26v18M24 40q-10 1-11-8 9 0 11 8zM24 40q10 1 11-8-9 0-11 8z" fill="#9fe3b8"/><path d="M11 6l7 6 6-9 6 9 7-6v11c0 8-6 12-13 12S11 25 11 17z" fill="#ff9dbf"/>` + mt2(19, 20, 29)],
+    "3A": ["lacb", `<path d="M8 22L9 6l10 6h10l10-6 1 16c0 12-6 20-16 20S8 34 8 22z" fill="#ffd3ab"/><path d="M21 30q3 3 6 0M3 26l7 1M3 33l7-2M45 26l-7 1M45 33l-7-2" fill="none"/>` + mt2(18, 24, 30)],
+    "3B": ["nhay", `<path d="M17 20C9 4 14 1 17 3c4 2 5 9 5 14h4c0-5 1-12 5-14 3-2 8 1 0 17" fill="#fff"/><circle cx="24" cy="31" r="14" fill="#fff"/><path d="M24 33v2q-3 3-5 1M24 35q3 3 5 1" fill="none"/>` + mt2(18, 29, 30)],
+    "4A": ["lacb", `<path d="M28 13l4-11" fill="none"/><path d="M12 15h24l-4 29H16z" fill="#f3d9c0"/><path d="M9 11h30v6H9z" fill="#fff"/><g fill="#6b4a5e" stroke="none"><circle cx="20" cy="39" r="2.600"/><circle cx="27" cy="40" r="2.600"/><circle cx="24" cy="35" r="2.600"/></g>` + mt2(20, 25, 28)],
+    "4B": ["lacb", `<path d="M15 24l9 21 9-21z" fill="#ffcf8f"/><path d="M12 25C6 21 9 13 14 13c1-7 19-7 20 0 5 0 8 8 2 12z" fill="#ffc4db"/><path d="M24 7V3" fill="none"/>` + mt2(20, 18, 28)],
+    "5A": ["bay", `<path d="M24 34q-5 5 0 11" fill="none"/><path d="M24 3c9 0 15 6 15 14S30 34 24 34 9 25 9 17 15 3 24 3z" fill="#a9d4ff"/><path d="M21 22q3 3 6 0" fill="none"/>` + mt2(18, 16, 30)],
+    "5B": ["bay", `<path d="M19 36l5 10 5-10z" fill="#ffb04d"/><path d="M15 24L7 34l9 1zM33 24l8 10-9 1z" fill="#ff9dbf"/><path d="M24 2c8 6 10 14 10 22 0 6-2 10-3 12H17c-1-2-3-6-3-12C14 16 16 8 24 2z" fill="#fff"/><circle cx="24" cy="19" r="5" fill="#a9d4ff"/>`],
+    "6A": ["dap", `<path d="M6 14l9 8 9-15 9 15 9-8-4 25H10z" fill="#ffd95e"/><circle cx="24" cy="6" r="2.500" fill="#ff9dbf"/>` + mt2(19, 30, 29)],
+    "6B": ["dap", `<path d="M12 9H5c0 9 3 12 9 13M36 9h7c0 9-3 12-9 13" fill="none"/><path d="M24 30v8M15 43h18l-3-5H18z" fill="#d9c8ff"/><path d="M12 5h24c0 14-3 25-12 25S12 19 12 5z" fill="#ffd95e"/>` + mt2(20, 15, 28)],
+    thth1: ["lacb", `<path d="M31 5l12 12-24 24-14 3 2-15z" fill="#ffd95e"/><path d="M31 5l4-2 10 10-2 4z" fill="#ff9dbf"/><path d="M7 29l12 12M5 44l5-1-4-4z" fill="#54418a"/>`],
+    thth2: ["bay", `<path d="M5 30a19 19 0 0 1 38 0" fill="none" stroke="#ff9dbf" stroke-width="6"/><path d="M12 30a12 12 0 0 1 24 0" fill="none" stroke="#ffd95e" stroke-width="6"/><path d="M5 40c-4-8 4-12 8-8 3-7 13-7 15-1 8-3 18 1 14 9z" fill="#fff"/>` + mt2(19, 36, 27)],
+    thth3: ["nhay", `<circle cx="24" cy="25" r="19" fill="#4b5a55"/><circle cx="24" cy="25" r="13.500" fill="#fff"/><g stroke="none"><circle cx="19" cy="20" r="3.500" fill="#ffb04d"/><circle cx="28" cy="19" r="3.500" fill="#8fd6a4"/><circle cx="24" cy="32" r="3" fill="#ff9dbf"/></g>` + mt2(19, 26, 29)],
+    thth4: ["dap", `<path d="M24 3l6 13 14 2-10 10 3 14-13-7-13 7 3-14L4 18l14-2z" fill="#ffd95e"/><path d="M21 28q3 3 6 0" fill="none"/>` + mt2(19, 23, 29)],
+    thth5: ["dap", `<path d="M13 7h22l9 12-20 25L4 19z" fill="#a9e4ff"/><path d="M4 19h40M13 7l5 12 6 25 6-25 5-12" fill="none"/>`],
+    thth6: ["nhay", `<path d="M12 22v13c6 6 18 6 24 0V22z" fill="#d9c8ff"/><path d="M24 6l22 10-22 11L2 16z" fill="#a884f5"/><path d="M41 19v13" fill="none"/><circle cx="41" cy="35" r="3" fill="#ffd95e"/>`],
+    topdoc: ["nhay", `<path d="M24 12C18 6 10 6 4 8v30c6-2 14-2 20 4 6-6 14-6 20-4V8c-6-2-14-2-20 4z" fill="#fff"/><path d="M24 12v30M10 16q5-1 9 2M10 24q5-1 9 2M38 16q-5-1-9 2M38 24q-5-1-9 2" fill="none"/>`],
+    topnghe: ["lacb", `<path d="M7 30V24a17 17 0 0 1 34 0v6" fill="none"/><rect x="4" y="26" width="10" height="16" rx="5" fill="#ff9dbf"/><rect x="34" y="26" width="10" height="16" rx="5" fill="#ff9dbf"/><path d="M21 38V28l8-2v10" fill="none"/><g fill="#54418a"><circle cx="19" cy="38" r="2"/><circle cx="27" cy="36" r="2"/></g>`]
+  };
+  const icS = (id, i = 0) => {
+    const x = ICB[id];
+    return x ? `<svg class="ics ${x[0]}" style="animation-delay:-${(i * 0.37 % 2).toFixed(2)}s" viewBox="0 0 48 48" fill="none" stroke="#54418a" stroke-width="2.800" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${x[1]}</svg>` : "";
+  };
+  const phaoHoa = (chu = "10점 만점!") => {
+    var _a2;
+    (_a2 = document.querySelector(".phao")) == null ? void 0 : _a2.remove();
+    const w = document.createElement("div");
+    w.className = "phao";
+    w.setAttribute("aria-hidden", "true");
+    w.innerHTML = `<canvas></canvas><b lang="ko">${chu}</b>`;
+    document.body.append(w);
+    if (matchMedia("(prefers-reduced-motion:reduce)").matches) return setTimeout(() => w.remove(), 2500);
+    const c = w.firstChild, W = innerWidth, H = innerHeight, k = Math.min(2, devicePixelRatio || 1), g = c.getContext("2d");
+    c.width = W * k;
+    c.height = H * k;
+    g.scale(k, k);
+    g.textAlign = "center";
+    g.textBaseline = "middle";
+    const M1 = ["#ff7fae", "#ffc93c", "#4fc592", "#5aa9f5", "#a884f5", "#ff9f5a"], CH = ["♥", "★", "●", "●", "✿", "ㄱ", "ㅎ", "ㅋ", "ㅏ", "ㅇ"], R = (a, b) => a + Math.random() * (b - a), P2 = [], lon = Math.min(1, W / 700) * 0.45 + 0.6;
+    let ten = [], t0 = performance.now(), tr = t0, sau = 0, n = 0;
+    const no = (x, y, s) => {
+      const m = M1[Math.random() * M1.length | 0], hai = M1[Math.random() * M1.length | 0];
+      for (let i = 0; i < s; i++) {
+        const a = Math.PI * 2 * i / s + R(-0.1, 0.1), v = R(120, 420) * lon;
+        P2.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 60, m: i % 3 ? m : hai, c: CH[Math.random() * CH.length | 0], q: R(0, 6), vq: R(-6, 6), s: R(12, 24) * lon, t: 0, l: R(1.1, 2) });
+      }
+    };
+    for (const x of [-10, W + 10]) for (let i = 0; i < 34; i++) P2.push({ x, y: H * 0.75, vx: (x < 0 ? 1 : -1) * R(120, 560) * lon, vy: -R(350, 900) * lon, m: M1[i % 6], c: CH[i % 10], q: R(0, 6), vq: R(-8, 8), s: R(13, 26) * lon, t: 0, l: R(1.8, 2.8) });
+    const ve = (t) => {
+      const d = Math.min(0.04, (t - tr) / 1e3);
+      tr = t;
+      if (!w.isConnected) return;
+      g.clearRect(0, 0, W, H);
+      if (n < 9 && t >= sau) {
+        sau = t + R(230, 420);
+        n++;
+        ten.push({ x: R(W * 0.12, W * 0.88), y: H, d: R(H * 0.12, H * 0.5), v: H * 1.5 });
+      }
+      ten = ten.filter((z) => {
+        z.y -= z.v * d;
+        g.fillStyle = "#ffc93c";
+        g.beginPath();
+        g.arc(z.x, z.y, 4, 0, 7);
+        g.fill();
+        g.globalAlpha = 0.35;
+        g.fillRect(z.x - 1.5, z.y, 3, 34);
+        g.globalAlpha = 1;
+        if (z.y < z.d) {
+          no(z.x, z.y, 32);
+          return false;
+        }
+        return true;
+      });
+      for (let i = P2.length; i--; ) {
+        const p = P2[i];
+        p.t += d;
+        if (p.t > p.l) {
+          P2.splice(i, 1);
+          continue;
+        }
+        p.vx *= 1 - 1.3 * d;
+        p.vy = p.vy * (1 - 1.1 * d) + 420 * d;
+        p.x += p.vx * d;
+        p.y += p.vy * d;
+        p.q += p.vq * d;
+        g.save();
+        g.globalAlpha = Math.min(1, (p.l - p.t) * 2.5);
+        g.translate(p.x, p.y);
+        g.rotate(p.q);
+        g.fillStyle = p.m;
+        g.font = `800 ${p.s}px Jua,"Noto Sans KR",sans-serif`;
+        g.fillText(p.c, 0, 0);
+        g.restore();
+      }
+      if (n < 9 || ten.length || P2.length) requestAnimationFrame(ve);
+      else w.remove();
+    };
+    requestAnimationFrame(ve);
+    setTimeout(() => w.remove(), 7500);
+  };
+  const CHU = [["ㄱ", "가"], ["ㅏ", "아"], ["ㄴ", "나"], ["ㅑ", "야"], ["ㄷ", "다"], ["ㅓ", "어"], ["ㄹ", "라"], ["ㅕ", "여"], ["ㅁ", "마"], ["ㅗ", "오"], ["ㅂ", "바"], ["ㅛ", "요"], ["ㅅ", "사"], ["ㅜ", "우"], ["ㅇ", "아"], ["ㅠ", "유"], ["ㅈ", "자"], ["ㅡ", "으"], ["ㅊ", "차"], ["ㅣ", "이"], ["ㅋ", "카"], ["ㅐ", "애"], ["ㅌ", "타"], ["ㅔ", "에"], ["ㅍ", "파"], ["ㅘ", "와"], ["ㅎ", "하"], ["ㅢ", "의"]], chuC = (i, k) => {
+    const [c, s] = CHU[(i * 2 + k) % CHU.length];
+    return `<button class="chu k${k} v${(i * 2 + k) % 5}" lang="ko" tabindex="-1" data-say="${s}" aria-label="Nghe chữ ${c}"><i>${c}</i></button>`;
+  };
+  const banDo = (ds) => {
+    const nay = ds.findIndex((d) => !d.khoa && d.pct < 100);
+    return `<p class="bdk"><b lang="ko">출발!</b></p><ol class="bdo">${ds.map((d, i) => `<li class="${i % 2 ? "ph" : "tr"} mz${i % 5} ${d.khoa ? "khoa" : ""} ${d.pct >= 100 ? "xong" : ""}"><div class="tram"><button class="nut" ${d.go ? `data-go="${esc(d.go)}"` : "disabled"} aria-label="${esc(d.ten)}${d.khoa ? ", cô chưa giao" : `, đã thuộc ${Math.floor(d.pct)}%`}" style="--p:${Math.min(100, d.pct)}%"><span><b>${d.so}</b>${matS(i, d.khoa)}</span></button>${d.pct >= 100 ? '<svg class="sao" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.500 7 .9-5.100 4.900 1.300 7L12 18l-6.200 3.300 1.300-7L2 9.400l7-.9z" fill="#ffcf3f" stroke="#54418a" stroke-width="1.800" stroke-linejoin="round"/></svg>' : ""}${i == nay ? `<div class="day" aria-hidden="true"><em lang="ko">여기!</em><svg viewBox="0 0 210 230"><use href="#nv-${["m", "o", "s", "n", "g"][(i + 2) % 5]}"/></svg></div>` : ""}</div><div class="bk">${d.h}${d.les}${d.them || ""}</div>${i < ds.length - 1 ? `<svg class="dg2" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${i % 2 ? "M100 0C100 62 0 38 0 100" : "M0 0C0 62 100 38 100 100"}"/><path d="${i % 2 ? "M100 0C100 62 0 38 0 100" : "M0 0C0 62 100 38 100 100"}"/></svg>${chuC(i, 0)}${chuC(i, 1)}${i == nay ? '<div class="lan2" aria-hidden="true"><svg viewBox="22 14 160 172"><use href="#nv-o"/></svg></div>' : ""}` : ""}</li>`).join("")}</ol><p class="bdk cuoi"><b lang="ko">도착!</b><span>${["m", "o", "s"].map((n) => `<svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-${n}"/></svg>`).join("")}</span></p>`;
+  };
   const LS = { get(k) {
     var _a2;
     try {
@@ -192,7 +350,7 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
     } catch {
     }
   }, m: {} };
-  let KT2 = false, ME = null, THE = LS.get("minah-the") || "", CO = null;
+  let KT = 0, KHOA = false, ME = null, THE = LS.get("minah-the") || "", CO = null;
   const LINK = "https://script.google.com/macros/s/AKfycbwyP-rVZ2Q7PsnqODIplz-3QDsAYZzVx8AZ6xUG1l48H-Qwh3g2Rr_i77eE-v1KbLfP/exec";
   const maychu = ((_d = (_c = self.google) == null ? void 0 : _c.script) == null ? void 0 : _d.run) || (() => {
     const mk2 = (o, n) => ({ withSuccessHandler: (f) => mk2(f, n), withFailureHandler: (f) => mk2(o, f), api: (t) => {
@@ -324,7 +482,8 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
       thanh();
       return route();
     }
-    KT2 = r.kt > 1;
+    KT = r.kt || 0;
+    KHOA = !!r.khoa;
     ME = { ma: r.ma, ten: r.ten, lop: r.lop };
     SACH = xepSach(r.sach);
     thanh();
@@ -360,14 +519,64 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
     const s = k.replace(/-[^-]+$/, "");
     return bai(s) ? s : s.replace(/-[^-]+$/, "");
   };
-  const hards = () => Object.keys(P).filter((k) => P[k] == 2 && bai(cha(k)));
+  var DAT = 9;
+  function thieu_(b, d) {
+    var r = [], c = function(k) {
+      return d[k] ? d[k].c : 0;
+    };
+    if (b.n && b.p.indexOf("t") >= 0 && c(b.id) < DAT) r.push("t");
+    if (b.g && b.p.indexOf("g") >= 0 && c(b.id + "-dg") < DAT) r.push("g");
+    return r;
+  }
+  function khoaBai_(bai2, d) {
+    var r = {}, cho = {};
+    bai2.forEach(function(b) {
+      if (/^top/.test(b.id)) return;
+      var q = b.id.split("-")[0];
+      if (cho[q]) {
+        r[b.id] = cho[q];
+        return;
+      }
+      if (thieu_(b, d).length) cho[q] = b.id;
+    });
+    return r;
+  }
+  const khoaB = () => KHOA && ME && !ME.co ? khoaBai_(L, DM) : {}, soB = (k) => {
+    const l = bai(k);
+    return l ? "bài " + l.l : "";
+  };
+  const canL = (l) => {
+    var _a2, _b2;
+    const k = (n) => DM[l.id + n] ? `${so(DM[l.id + n].c * 10)}%` : "chưa làm", m = [];
+    if (l.n && l.p.includes("t")) m.push([((_a2 = DM[l.id]) == null ? void 0 : _a2.c) >= DAT, "Kiểm tra từ vựng: " + k("")]);
+    if (l.g && l.p.includes("g")) m.push([((_b2 = DM[l.id + "-dg"]) == null ? void 0 : _b2.c) >= DAT, "Dịch câu ngữ pháp: " + k("-dg")]);
+    return m.length ? `<span class="dk">${m.map(([d, t]) => `<i class="${d ? "yes" : "cl"}">${d ? "✓ " : ""}${t}</i>`).join("")}</span>` : "";
+  };
+  const moKhoa = (truoc) => {
+    var _a2;
+    const s = khoaB(), m = Object.keys(truoc).filter((k) => !s[k]);
+    if (!m.length) return;
+    vui(1, "축하해요!");
+    const e = document.createElement("div");
+    e.className = "mkh";
+    e.setAttribute("role", "status");
+    e.innerHTML = `🔓 Em đã mở khóa <b>${esc(soB(m[0]))}</b> rồi!`;
+    (_a2 = document.querySelector(".mkh")) == null ? void 0 : _a2.remove();
+    document.body.append(e);
+    setTimeout(() => e.remove(), 4500);
+  };
+  const hards = () => {
+    const kh = khoaB();
+    return Object.keys(P).filter((k) => P[k] == 2 && bai(cha(k)) && !kh[cha(k)]);
+  };
   const qua = (l) => {
     var _a2;
     return ((_a2 = DM[l.id]) == null ? void 0 : _a2.c) >= 10;
   };
   const the = (l) => {
     const d = Object.keys(P).filter((i) => P[i] == 1 && i.startsWith(l.id + "-") && !/-g\d+$/.test(i)).length, x = DM[l.id], t = l.p.includes("t"), tre = l.han && l.han < NAY && t && !qua(l);
-    return `<button data-go="${esc(l.id)}"><b lang="${tgB(l)}">${esc(l.k)}</b><span>${esc(moTa(l))}</span><small>${[l.p.includes("v") && l.n && l.n + " từ", l.p.includes("g") && l.g && l.g + " ngữ pháp", t && "có kiểm tra", d && `đã thuộc ${d} từ`].filter(Boolean).join(", ")}</small><span class="tt">${t && laT(l.id) && !qua(l) ? `<i class="cl">Đã qua kiểm tra ${dkN(l)}/${l.n + l.g} mục</i>` : x ? `<i class="${qua(l) ? "yes" : "cl"}">${qua(l) ? "Đã qua hết" + (laT(l.id) ? "" : ", 10 điểm") : "Cao nhất " + so(x.c) + ", chưa qua hết"}</i>` : t ? '<i class="cl">Chưa làm kiểm tra</i>' : ""}${l.han ? `<i class="${tre ? "no" : "cl"}">${l.han == NAY ? "Hạn hôm nay" : (tre ? "Đã quá hạn " : "Hạn ") + ngv(l.han)}</i>` : ""}</span>${l.p.includes("v") ? `<span class="bar"><i style="width:${l.n ? d / l.n * 100 : 0}%"></i></span>` : ""}</button>`;
+    const kh = khoaB()[l.id];
+    return `<button ${kh ? 'disabled class="khoa"' : `data-go="${esc(l.id)}"`}><b lang="${tgB(l)}">${esc(l.k)}</b><span>${esc(moTa(l))}</span><small>${[l.p.includes("v") && l.n && l.n + " từ", l.p.includes("g") && l.g && l.g + " ngữ pháp", t && "có kiểm tra", d && `đã thuộc ${d} từ`].filter(Boolean).join(", ")}</small><span class="tt">${t && laT(l.id) && !qua(l) ? `<i class="cl">Đã qua kiểm tra ${dkN(l)}/${l.n + l.g} mục</i>` : x ? `<i class="${qua(l) ? "yes" : "cl"}">${qua(l) ? "Đã qua hết" + (laT(l.id) ? "" : ", 10 điểm") : "Cao nhất " + so(x.c) + ", chưa qua hết"}</i>` : t ? '<i class="cl">Chưa làm kiểm tra</i>' : ""}${kh ? `<i class="cl">🔒 Qua ${esc(soB(kh))} trước</i>` : ""}${l.han ? `<i class="${tre ? "no" : "cl"}">${l.han == NAY ? "Hạn hôm nay" : (tre ? "Đã quá hạn " : "Hạn ") + ngv(l.han)}</i>` : ""}</span>${l.p.includes("v") ? `<span class="bar"><i style="width:${l.n ? d / l.n * 100 : 0}%"></i></span>` : ""}</button>`;
   };
   let SACH = [], tu = "@giao";
   const TENBO = { "TOPIK II": { ko: "TOPIK II", ten: "Lý thuyết cấp 3, 4, 5, 6. " }, "SNU 한국어+": { ko: "서울대 한국어+", ten: "SNU Korean+. " } }, CAP = ["Sơ cấp", "Trung cấp", "Cao cấp"];
@@ -395,7 +604,6 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
   };
   const lopT = () => /^lớp/i.test(ME.lop) ? ME.lop : "Lớp " + ME.lop;
   const mo = (q) => q.bai.filter((b) => bai(b.id)).length;
-  const mat = (n) => `<svg viewBox="0 0 60 30" aria-hidden="true">${n ? '<g fill="#fff"><circle cx="18" cy="12" r="9"/><circle cx="42" cy="12" r="9"/></g><g fill="#54418a"><circle cx="20" cy="13" r="4.5"/><circle cx="44" cy="13" r="4.5"/></g><path d="M24 22q6 7 12 0" fill="none" stroke="#3b2a6b" stroke-width="3.5" stroke-linecap="round"/>' : '<path d="M10 12q8 7 16 0M34 12q8 7 16 0M27 23h6" fill="none" stroke="#3b2a6b" stroke-width="3.5" stroke-linecap="round"/>'}</svg>`;
   function home() {
     $("chao").textContent = "Chào " + ME.ten;
     $("chp").hidden = !!L.length;
@@ -416,7 +624,7 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
       const d = s.q.find(mo), n = s.q.reduce((a, q) => a + q.bai.reduce((a2, b) => a2 + b.n, 0), 0), g = s.q.reduce((a, q) => a + q.bai.reduce((a2, b) => a2 + b.g, 0), 0);
       return `<div class="shelf"><div class="hd"><div><h3 lang="ko">${esc(s.ko)}</h3><p>${esc(s.ta)}, ${n.toLocaleString("vi")} từ và ${g} ngữ pháp.</p></div>${d ? `<button data-go="@${esc(d.id)}">Xem các bài</button>` : "<button disabled>Cô chưa giao</button>"}</div><div class="bks ${s.q.length < 7 ? "few" : ""}">${s.q.map((q, i) => {
         const k = mo(q);
-        return `<button class="c${q.c} ${i % 2 ? "alt" : ""} ${k ? "" : "khoa"}" ${k ? `data-go="@${esc(q.id)}"` : "disabled"} aria-label="${esc(q.ten)}, ${k ? `cô đã giao ${k} trên ${q.bai.length} bài` : "cô chưa giao"}"><b>${esc(q.ten)}</b>${mat(k)}<small>${k && k < q.bai.length ? k + "/" : ""}${q.bai.length} bài</small></button>`;
+        return `<button class="c${q.c} ${i % 2 ? "alt" : ""} ${k ? "" : "khoa"}" ${k ? `data-go="@${esc(q.id)}"` : "disabled"} aria-label="${esc(q.ten)}, ${k ? `cô đã giao ${k} trên ${q.bai.length} bài` : "cô chưa giao"}"><b>${esc(q.ten)}</b>${matS(MATQ.indexOf(q.id), !k)}${icS(q.id, i)}<small>${k && k < q.bai.length ? k + "/" : ""}${q.bai.length} bài</small></button>`;
       }).join("")}</div>${s.q.length == 12 && s.q[0].cap == 0 ? `<div class="lv">${CAP.map((t) => `<span>${t}</span>`).join("")}</div>` : ""}</div>`;
     }).join("") + (ME.co ? "" : $("cach").innerHTML);
   }
@@ -428,13 +636,15 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
       if (!m.has(u)) m.set(u, []);
       m.get(u).push(b);
     }
-    return [...m].map(([u, bs]) => {
+    return banDo([...m].map(([u, bs], iu) => {
+      var _a2;
       const [k, v] = DANG[u] || [bs[0].k, bs[0].v];
-      return `<div class="unit ${bs.some((b) => bai(b.id)) ? "" : "khoa"}"><div><h2><span>${esc(k)}</span><small>${esc(v)}</small></h2></div><div class="les ly">${bs.map((b) => {
+      const mo1 = bs.filter((b) => bai(b.id)), tn = bs.reduce((a, b) => a + (b.n || b.g), 0), td = bs.reduce((a, b) => a + Object.keys(P).filter((i) => P[i] == 1 && i.startsWith(b.id + "-") && (!b.n || !/-g\d+$/.test(i))).length, 0);
+      return { so: iu + 1, ten: k, khoa: !mo1.length, go: (_a2 = mo1[0]) == null ? void 0 : _a2.id, pct: td / tn * 100, h: `<h2><span>${esc(k)}</span><small>${esc(v)}</small></h2>`, les: `<div class="les ly">${bs.map((b) => {
         const l = bai(b.id), d = l ? Object.keys(P).filter((i) => P[i] == 1 && i.startsWith(b.id + "-") && (!b.n || !/-g\d+$/.test(i))).length : 0, n = l && !ME.co ? dkN(b) : 0, h = l == null ? void 0 : l.han;
         return `<button ${l ? `data-go="${esc(b.id)}"` : "disabled"}><b>${bs.length > 1 ? esc(b.k) : "Vào học"}</b><small>${bs.length > 1 ? esc(b.v) + "<br>" : ""}${[b.n && b.n + " từ", b.g && b.g + " ngữ pháp"].filter(Boolean).join(", ")}${d ? `, đã thuộc ${d} ${b.n ? "từ" : "ngữ pháp"}` : ""}${n ? `, đã qua kiểm tra ${n} mục` : ""}${h ? `, hạn ${h == NAY ? "hôm nay" : ngv(h)}` : ""}${l ? "" : "<br>Cô chưa giao"}</small>${l ? `<span class="bar"><i style="width:${d / (b.n || b.g) * 100}%"></i></span>` : ""}</button>`;
-      }).join("")}</div></div>`;
-    }).join("");
+      }).join("")}</div>` };
+    }));
   };
   function quyen(id) {
     const s = SACH.find((s2) => s2.q.some((q2) => q2.id == id)), q = s == null ? void 0 : s.q.find((q2) => q2.id == id);
@@ -442,10 +652,10 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
     $("lt").textContent = s.ko;
     $("lt").lang = "ko";
     $("ls").textContent = `${/^\d/.test(q.ten) ? "Quyển " + q.ten : q.ten}${q.cap >= 0 ? ", " + CAP[q.cap].toLowerCase() : ""}. ${ME.co ? q.bai.length + " bài, đều mở được." : `Cô đã giao ${mo(q)} trên ${q.bai.length} bài.`}`;
-    $("home").innerHTML = `<div class="scroll" id="books" role="tablist" aria-label="Chọn quyển">${s.q.map((x) => `<button role="tab" ${mo(x) ? `data-go="@${esc(x.id)}"` : "disabled"} aria-selected="${x == q}">${esc(x.ten)}</button>`).join("")}</div><div id="units">${laT(id) ? dangT(q) : q.bai.map((b) => {
-      const l = bai(b.id), x = DM[b.id], d = l ? Object.keys(P).filter((i) => P[i] == 1 && i.startsWith(b.id + "-") && !/-g\d+$/.test(i)).length : 0;
-      return `<div class="unit ${l ? "" : "khoa"}"><div><h2><span lang="${tgB(b)}">${laT(b.id) ? "" : `Bài ${esc(b.l)}. `}${esc(b.k)}</span><small>${esc(b.v)}</small></h2></div><div class="les"><button ${l ? `data-go="${esc(b.id)}"` : "disabled"}>${laT(b.id) ? `<b>${l ? "Vào học" : "Cô chưa giao"}</b>` : `<b>${esc(b.l)}</b><span>${l ? "Vào ôn bài " + esc(b.l) : "Cô chưa giao bài này"}</span>`}<small>${[b.n && b.n + " từ", b.g && b.g + " ngữ pháp"].filter(Boolean).join(", ")}${d ? `, đã thuộc ${d} từ` : ""}${laT(b.id) ? l && dkN(b) ? `, đã qua kiểm tra ${dkN(b)} mục` : "" : x ? `, điểm kiểm tra ${so(x.c)}` : ""}${(l == null ? void 0 : l.han) ? `, hạn ${l.han == NAY ? "hôm nay" : ngv(l.han)}` : ""}</small>${l ? `<span class="bar"><i style="width:${b.n ? d / b.n * 100 : 0}%"></i></span>` : ""}</button></div></div>`;
-    }).join("")}</div>`;
+    $("home").innerHTML = `<div class="scroll" id="books" role="tablist" aria-label="Chọn quyển">${s.q.map((x) => `<button role="tab" ${mo(x) ? `data-go="@${esc(x.id)}"` : "disabled"} aria-selected="${x == q}">${esc(x.ten)}</button>`).join("")}</div><div id="units">${KHOA && !laT(id) ? `<p class="mo2" style="text-align:center">Đạt từ 90% ở Kiểm tra từ vựng và Kiểm tra dịch (trong Ngữ pháp) thì bài sau tự mở.</p>` : ""}${laT(id) ? dangT(q) : banDo(q.bai.map((b) => {
+      const l0 = bai(b.id), kh = khoaB()[b.id], l = kh ? null : l0, x = DM[b.id], d = l ? Object.keys(P).filter((i) => P[i] == 1 && i.startsWith(b.id + "-") && !/-g\d+$/.test(i)).length : 0;
+      return { so: esc(b.l), ten: b.k, khoa: !l, go: l && b.id, pct: (x == null ? void 0 : x.c) >= 10 || KHOA && l && canL(l) && !thieu_(l, DM).length ? 100 : b.n ? Math.min(99.9, d / b.n * 100) : 0, h: `<h2><span lang="${tgB(b)}">${laT(b.id) ? "" : `Bài ${esc(b.l)}. `}${esc(b.k)}</span><small>${esc(b.v)}</small></h2>`, them: KHOA && l ? canL(l) : "", les: `<div class="les"><button ${l ? `data-go="${esc(b.id)}"` : "disabled"}>${laT(b.id) ? `<b>${l ? "Vào học" : "Cô chưa giao"}</b>` : `<b>${esc(b.l)}</b><span>${l ? "Vào ôn bài " + esc(b.l) : kh ? "🔒 Qua " + esc(soB(kh)) + " trước đã" : "Cô chưa giao bài này"}</span>`}<small>${[b.n && b.n + " từ", b.g && b.g + " ngữ pháp"].filter(Boolean).join(", ")}${d ? `, đã thuộc ${d} từ` : ""}${laT(b.id) ? l && dkN(b) ? `, đã qua kiểm tra ${dkN(b)} mục` : "" : x ? `, điểm kiểm tra ${so(x.c)}` : ""}${(l == null ? void 0 : l.han) ? `, hạn ${l.han == NAY ? "hôm nay" : ngv(l.han)}` : ""}</small>${l ? `<span class="bar"><i style="width:${b.n ? d / b.n * 100 : 0}%"></i></span>` : ""}</button></div>` };
+    }))}</div>`;
   }
   function giao() {
     $("lt").textContent = "Bài cô giao cho em";
@@ -505,7 +715,7 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
   });
   const lich = ((_f = (_e = self.google) == null ? void 0 : _e.script) == null ? void 0 : _f.history) || { push: (s) => history.pushState(s, ""), setChangeHandler: (f) => addEventListener("popstate", (e) => f({ state: e.state })) };
   const nav = (r) => {
-    if (!ME) return;
+    if (!ME || khoaB()[r]) return;
     if (ME.co && (!r || r == "@giao")) r = "@co";
     if (r && r[0] != "@" && r != "tu-kho") tu = S.r[0] == "@" ? S.r : ME.co ? "@bai" : "@giao";
     try {
@@ -521,7 +731,7 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
       var _a2;
       if (ME) {
         const r = (_a2 = e.state) == null ? void 0 : _a2.r;
-        S.r = r && (r == "tu-kho" || r[0] == "@" || bai(r)) ? r : ME.co ? "@co" : "";
+        S.r = r && (r == "tu-kho" || r[0] == "@" || bai(r) && !khoaB()[r]) ? r : ME.co ? "@co" : "";
         route();
       }
     });
@@ -614,16 +824,21 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
     })();
     return (z) => m.get(z) || [];
   };
-  const MD = { v: [["list", "Danh sách"], ["card", "Thẻ ghi nhớ"], ["quiz", "Trắc nghiệm"], ["type", "Gõ từ"], ["match", "Ghép đôi"]], g: [["list", "Danh sách"], ["card", "Thẻ ghi nhớ"], ["quiz", "Trắc nghiệm"], ["order", "Sắp xếp câu"], ["bt", "Bài tập"]] };
+  const MD = { v: [["list", "Danh sách"], ["card", "Thẻ ghi nhớ"], ["quiz", "Trắc nghiệm"], ["type", "Gõ từ"], ["match", "Ghép đôi"]], g: [["list", "Danh sách"], ["card", "Thẻ ghi nhớ"], ["quiz", "Trắc nghiệm"], ["order", "Sắp xếp câu"], ["bt", "Bài tập"], ["dich", "Kiểm tra dịch"]] };
   function draw() {
     $("lm").firstElementChild.setAttribute("href", "#nv-" + ["m", "o", "s", "n", "g"][(+S.r.split("-")[1] || 0) % 5]);
     $("kinds").innerHTML = [["v", "Từ vựng"], ["g", "Ngữ pháp"], ["t", "Kiểm tra"]].filter(([k]) => S.r == "tu-kho" ? k != "t" : bai(S.r).p.includes(k) && (!laT(S.r) || k == "t" || set(k).length)).map(([k, n]) => `<button role="tab" data-k="${k}" aria-selected="${k == S.kind}">${n}${k == "t" ? "" : ` (${set(k).length})`}</button>`).join("");
     $("modes").hidden = S.kind == "t";
-    $("modes").innerHTML = (MD[S.kind] || []).filter(([k]) => (k != "bt" || coBT()) && (k != "order" || !laT(S.r)) && (!laT(S.r) || S.kind != "v" || hopL(set("v"), k).length)).map(([k, n]) => `<button role="tab" data-m="${k}" aria-selected="${k == S.mode}">${n}</button>`).join("");
+    $("modes").innerHTML = (MD[S.kind] || []).filter(([k]) => (k != "bt" || coBT()) && (k != "dich" || khoD()) && (k != "order" || !laT(S.r)) && (!laT(S.r) || S.kind != "v" || hopL(set("v"), k).length)).map(([k, n]) => `<button role="tab" data-m="${k}" aria-selected="${k == S.mode}">${n}</button>`).join("");
     $("mucl").hidden = true;
     if (S.kind == "t" && laT(S.r)) return testT();
     if (S.kind == "t" && set("g").length + set("v").length) return test();
     if (!set().length) return $("box").innerHTML = `<p class="row">${S.r == "tu-kho" ? "Chưa có mục nào ở đây. Khi em đánh dấu chưa thuộc hoặc trả lời sai, mục đó sẽ vào danh sách này." : "Bài này chưa có nội dung ở phần này."}</p>`;
+    if (S.mode == "dich") {
+      if (S.kind == "g" && khoD()) return dichT();
+      S.mode = "list";
+      return draw();
+    }
     if (mucL() && !hopL(set("v")).length) {
       S.mode = "list";
       return draw();
@@ -797,7 +1012,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
   const old = () => {
     var _a2;
     const o = sv[key()], q = (_a2 = o == null ? void 0 : o.q) == null ? void 0 : _a2.concat(o.l || []).map((q2) => q2.id || q2);
-    return (q == null ? void 0 : q.length) && q.every((i) => mx(i)) ? o : null;
+    return (q == null ? void 0 : q.length) && q.every((i) => M.has(i)) ? o : null;
   };
   const quit = () => {
     if (S.mode == "bt" && S.sec) return moBT("");
@@ -867,6 +1082,31 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     return `<div class="row"><span>Câu ${Math.min(s.i + 1, s.n)}/${s.n}</span><span class="g">Đúng ${s.ok}</span>${btns}</div><div class="pg"><i style="width:${s.i / s.n * 100}%"></i></div>`;
   };
   const ex = (x, j = 0) => x.tp ? `${x.dh && !x.q0 ? `<p><b>${esc(x.dl)}:</b> ${esc(x.dh)}</p>` : ""}${x.vd ? `<p class="vd1"><b>Ví dụ:</b> <span lang="ko">${hl(x.vd)}</span>${x.vdn ? `<i>${esc(x.vdn)}</i>` : ""}</p>` : ""}` : x.g ? `<p lang="ko">${hl(x.e[j][0])} ${spk(pl(x.e[j][0]))}</p><p>${esc(x.e[j][1])}</p>${x.m ? `<p><b>Mẹo nhớ:</b> ${esc(x.m)}</p>` : ""}` : "";
+  let lien = 0, vuiT = 0;
+  const LOI = { y: ["딩동댕!", "잘했어요!", "최고예요!", "와, 대단해요!", "짝짝짝!", "맞았어요!"], n: ["땡!", "앗, 아까워요!", "어머나!", "아이고!", "괜찮아요!", "다시 해 봐요!"] };
+  const vui = (ok, chu) => {
+    var _a2;
+    if (!chu) lien = ok ? lien + 1 : 0;
+    const to = chu || ok && lien % 5 == 0, nd = ok ? ["m", "o", "s", "n", "g"][Math.random() * 5 | 0] : "buon", l = LOI[ok ? "y" : "n"], e = document.createElement("div"), vv = self.visualViewport;
+    e.className = "vui " + (ok ? to ? "dung to" : "dung" : "sai");
+    e.setAttribute("aria-hidden", "true");
+    e.style.top = Math.max(0, (vv == null ? void 0 : vv.offsetTop) || 0) + "px";
+    e.innerHTML = (ok ? Array.from({ length: to ? 26 : 12 }, (_, i) => {
+      const g = Math.PI * (0.45 + Math.random() * 0.75), r = (to ? 120 : 70) + Math.random() * (to ? 170 : 90);
+      return `<i style="--x:${Math.round(Math.cos(g) * r)}px;--y:${Math.round(Math.sin(g) * r)}px;color:${["#ff9dbf", "#f3b72e", "#5cc99a", "#6db3f2", "#a884f5"][i % 5]};animation-delay:${(Math.random() * 0.12).toFixed(2)}s">${"♥★●✿"[i % 4]}</i>`;
+    }).join("") : '<i class="mh">💦</i>') + `<b lang="ko">${chu ? chu : to ? `${lien} câu liền! 대박!` : l[Math.random() * l.length | 0]}</b><svg viewBox="0 0 210 230"><use href="#nv-${nd}"/></svg>`;
+    (_a2 = document.querySelector(".vui")) == null ? void 0 : _a2.remove();
+    document.body.append(e);
+    clearTimeout(vuiT);
+    vuiT = setTimeout(() => e.remove(), to ? 1900 : 1300);
+    if (!ok) requestAnimationFrame(() => {
+      const b = $("box").firstElementChild;
+      if (b) {
+        b.classList.add("lac");
+        setTimeout(() => b.classList.remove("lac"), 450);
+      }
+    });
+  };
   const miss = (id) => {
     mark(id, 2);
     if (!S.s.bad.includes(id)) S.s.bad.push(id);
@@ -889,6 +1129,15 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     s.i++;
     s.a = null;
     run();
+  };
+  const tuQua = (ok) => {
+    $("nx").onclick = next;
+    if (!ok) return $("nx").focus({ preventScroll: true });
+    $("nx").hidden = true;
+    const s = S.s, i = s.i;
+    setTimeout(() => {
+      if (S.s === s && s.i == i && s.a != null) next();
+    }, 900);
   };
   function end() {
     drop();
@@ -933,15 +1182,17 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
       const y = M.get(o);
       return `<button data-o="${i}" ${done ? "disabled" : ""} class="${done ? o == x.id ? "r" : i == s.a ? "x" : "" : ""}" ${kv ? "" : 'lang="ko"'}>${i + 1}. ${esc(dh2 ? y.dh : kv ? y.v : y.k)}</button>`;
     }).join("")}</div>${done ? `<div class="fb ${q.o[s.a] == x.id ? "yes" : "no"}"><p><b>${q.o[s.a] == x.id ? "Đúng rồi." : "Chưa đúng."}</b> <span lang="ko">${esc(x.k)}</span>: ${esc(x.v)} ${x.g ? "" : spk(x.k)}</p>${ex(x, q.j)}</div><div class="row"><button class="pri" id="nx">Câu tiếp</button></div>` : ""}</div>`;
-    if (done) {
-      $("nx").onclick = next;
-      $("nx").focus({ preventScroll: true });
-    } else $("box").querySelectorAll("[data-o]").forEach((b) => b.onclick = () => {
+    if (done) tuQua(q.o[s.a] == x.id);
+    else $("box").querySelectorAll("[data-o]").forEach((b) => b.onclick = () => {
       s.a = +b.dataset.o;
       if (q.o[s.a] == x.id) {
+        vui(1);
         s.ok++;
         if (S.r == "tu-kho" && !s.bad.includes(x.id)) mark(x.id, 1);
-      } else miss(x.id);
+      } else {
+        vui(0);
+        miss(x.id);
+      }
       quiz();
       wire();
     });
@@ -966,7 +1217,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
   };
   function type() {
     const s = S.s, x = M.get(s.q[s.i]), done = s.a != null, ok = done && s.a.ok, ln = x.k.replace(/\([^)]*\)/g, "").replace(/[^가-힣]/g, "").length;
-    $("box").innerHTML = `<div class="q">${top()}<div class="ask"><b>${esc(x.v)}</b><span>${esc(x.t)}, ${ln} âm tiết</span></div>${done ? `<div class="fb ${ok ? "yes" : "no"}"><p><b>${ok ? "Đúng rồi." : "Đáp án:"}</b> <span lang="ko">${esc(x.k)} ${esc(x.p)}</span> ${spk(x.k)}</p>${s.a.t && nm(s.a.t) != nm(x.k) ? `<p>Em đã gõ: <span lang="ko">${esc(s.a.t)}</span>${s.a.alt ? ". Từ này cùng nghĩa nên vẫn tính đúng." : ""}</p>` : ""}</div><div class="row"><button class="pri" id="nx">Câu tiếp</button></div>` : `<form id="tf"><div class="row"><input type="text" id="ti" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ tiếng Hàn" aria-label="Gõ từ tiếng Hàn"></div><div class="row"><button class="pri">Kiểm tra</button><button type="button" id="hi">Gợi ý</button><button type="button" id="sk">Không nhớ</button><span id="ht" lang="ko"></span></div></form>`}</div>`;
+    $("box").innerHTML = `<div class="q">${top()}${!done && s.tr ? `<div class="fb yes" style="margin:0 0 14px"><p><b>Đúng rồi.</b> <span lang="ko">${esc(s.tr[0])}</span>: ${esc(s.tr[1])}</p></div>` : ""}<div class="ask"><b>${esc(x.v)}</b><span>${esc(x.t)}, ${ln} âm tiết</span></div>${done ? `<div class="fb ${ok ? "yes" : "no"}"><p><b>${ok ? "Đúng rồi." : "Đáp án:"}</b> <span lang="ko">${esc(x.k)} ${esc(x.p)}</span> ${spk(x.k)}</p>${s.a.t && nm(s.a.t) != nm(x.k) ? `<p>Em đã gõ: <span lang="ko">${esc(s.a.t)}</span>${s.a.alt ? ". Từ này cùng nghĩa nên vẫn tính đúng." : ""}</p>` : ""}</div><div class="row"><button class="pri" id="nx">Câu tiếp</button></div>` : `<form id="tf"><div class="row"><input type="text" id="ti" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ tiếng Hàn" aria-label="Gõ từ tiếng Hàn"></div><div class="row"><button class="pri">Kiểm tra</button><button type="button" id="hi">Gợi ý</button><button type="button" id="sk">Không nhớ</button><span id="ht" lang="ko"></span></div></form>`}</div>`;
     if (done) {
       $("nx").onclick = next;
       $("nx").focus({ preventScroll: true });
@@ -975,11 +1226,14 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     const fin = (t) => {
       const [ok2, alt] = right(x, t);
       s.a = { ok: ok2, t, alt };
+      vui(ok2);
       if (ok2) {
         s.ok++;
         if (!s.h && (P[x.id] != 2 || S.r == "tu-kho")) mark(x.id, 1);
       } else miss(x.id);
       s.h = 0;
+      s.tr = ok2 ? [x.k, x.v] : null;
+      if (ok2) return next();
       type();
       wire();
     };
@@ -1012,12 +1266,13 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
       order();
       wire();
     };
-    if (done) return $("nx").onclick = next;
+    if (done) return tuQua(s.a.ok);
     $("box").querySelectorAll("[data-j]").forEach((b) => b.onclick = () => {
       used.push(+b.dataset.j);
       if (used.length == q.t.length) {
         const ok = used.map((j) => q.t[j]).join(" ") == pl(x.e[q.j][0]);
         s.a = { ok };
+        vui(ok);
         if (ok) s.ok++;
         else miss(x.id);
       }
@@ -1108,6 +1363,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     const s = S.s, q = s.q[s.i], vang = ly == "gio" && !s.i && ((_a2 = s.tb) == null ? void 0 : _a2.ly) == "gio";
     clearInterval(dh);
     if ((ly == "sai" || ly == "gio") && !vang) {
+      vui(0);
       s.lai++;
       const z = (_d2 = (_b2 = s.sai)[_c2 = q.id]) != null ? _d2 : _b2[_c2] = { n: 0, t: "" };
       z.n++;
@@ -1131,6 +1387,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     if (s.nghi || s.xong || Date.now() < s.han - GIAY(q) * 1e3 + 250) return;
     if (Date.now() > s.han + 300) return truotT("gio");
     if (!(q.ty ? right(x, a)[0] : a == q.id)) return truotT("sai", tl);
+    vui(1);
     s.tb = null;
     s.dung++;
     ((_a2 = s.ds) != null ? _a2 : s.ds = []).push({ i: q.id, g: q.ty ? 1 : 0, a });
@@ -1140,6 +1397,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     if (s.i >= s.q.length) {
       clearInterval(dh);
       s.xong = Date.now();
+      phaoHoa("완벽해요!");
       nopT(s, 1);
       testT();
     } else vaoT();
@@ -1375,6 +1633,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
       clearTimeout(th);
       s.sai = s.q.map((_, i) => i).filter((i) => !dungBT(cs[i], s.dr[i]));
       if (s.lan == 1) s.dau = s.q.length - s.sai.length;
+      if (s.lan == 1 && !s.sai.length) phaoHoa();
       s.nop = 1;
       luuBT();
       bt();
@@ -1432,13 +1691,6 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
       $("kinds").scrollIntoView({ block: "start" });
     });
   }
-  let DM = {};
-  const so = (n) => String(n).replace(".", ","), tg = (ms) => {
-    const t = Math.max(1, Math.round(ms / 1e3));
-    return (t > 59 ? Math.floor(t / 60) + " phút " : "") + t % 60 + " giây";
-  };
-  const han = (l) => l.han ? ` Hạn nộp: ${ngv(l.han)}${l.han < NAY ? ", bài nộp bây giờ sẽ ghi là trễ" : ""}.` : "";
-  const KTU = 30, KCAU = 3, GIAY = (q) => q.ty == 2 ? Math.max(45, Math.min(120, Math.round(20 + amt(mx(q.id).k) * 2.5))) : q.ty ? 30 : 20, amt = (k) => k.replace(/\([^)]*\)/g, "").replace(/[^가-힣]/g, "").length;
   function cauDich_(x) {
     var a = [], co = {}, dai = 40;
     function them(k, v) {
@@ -1461,18 +1713,16 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     (x.e || []).forEach(function(y) {
       them(y[0], y[1]);
     });
-    if (a.length < 3) {
-      dai = 60;
-      (x.e || []).forEach(function(y) {
-        them(y[0], y[1]);
-      });
-    }
-    if (a.length < 3) (x.u || []).forEach(function(y) {
+    dai = 60;
+    (x.e || []).forEach(function(y) {
+      them(y[0], y[1]);
+    });
+    (x.u || []).forEach(function(y) {
       if (y && Array.isArray(y[1])) y[1].forEach(function(z) {
         them(z[0], z[1]);
       });
     });
-    if (a.length < 3) (x.tt || []).forEach(function(y) {
+    (x.tt || []).forEach(function(y) {
       them(y[2], y[3]);
     });
     return a;
@@ -1503,23 +1753,164 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     }
     return d[b.length] <= han2 ? 2 : 0;
   }
-  const kc = {}, cauD = (x) => x.cd || (x.cd = cauDich_(x)), mx = (i) => {
-    if (!i.includes("~")) return M.get(i);
+  const SOCAU = 20, SAIMAX = 0.7, cauD = (x) => x.cd || (x.cd = cauDich_(x)), mx = (i) => {
     const [a, j] = i.split("~"), x = M.get(a), c = x && cauD(x)[j];
-    return c && (kc[i] = kc[i] || { id: i, k: c[0], v: c[1], c, np: x.k });
+    return c && { k: c[0], v: c[1], c, np: x.k, g: a };
   };
-  const coCau = () => ME.co || KT2, npKT = () => coCau() ? S.r == "tu-kho" ? shuf(set("g")).slice(0, 5) : set("g") : [], soCau = () => npKT().reduce((a, x) => a + Math.min(KCAU, cauD(x).length), 0);
-  const chon = () => ({ w: (coCau() ? shuf(set("v")).slice(0, KTU) : set("v")).map((x) => x.id), c: npKT().flatMap((x) => shuf(cauD(x).map((_, j) => x.id + "~" + j)).slice(0, KCAU)) });
-  const plan = (s) => {
-    const v = shuf(s.w ? s.w.map((i) => M.get(i)) : set("v")), m = Math.ceil(v.length / 2), a = [...v].sort((x, y) => (amt(y.k) > 10) - (amt(x.k) > 10));
-    return shuf([...a.slice(0, m).map((x) => {
-      const q = mk(x, "kv");
-      return { id: x.id, o: q.o };
-    }), ...a.slice(m).map((x) => ({ id: x.id, ty: 1 })), ...(s.c || []).map((id) => ({ id, ty: 2 }))]);
+  const khoD = () => S.r == "tu-kho" ? 0 : set("g").reduce((n, x) => n + cauD(x).length, 0), daD = {}, hanD = (q) => Math.max(45, Math.min(120, Math.round(20 + amt(mx(q).k) * 2.5)));
+  const bocD = () => {
+    var _a2, _b2;
+    const d = (_b2 = daD[_a2 = S.r]) != null ? _b2 : daD[_a2] = /* @__PURE__ */ new Set(), n = Math.min(SOCAU, khoD()), q = [], mo2 = (i) => d.has(i) ? 1 : 0;
+    let g = shuf(set("g")).map((x) => shuf(cauD(x).map((_, j) => x.id + "~" + j)).sort((a, b) => mo2(a) - mo2(b)));
+    while (q.length < n) {
+      for (const a of g) if (a.length && q.length < n) q.push(a.shift());
+      g = g.filter((a) => a.length);
+    }
+    q.forEach((i) => d.add(i));
+    if (d.size >= khoD()) d.clear();
+    return shuf(q);
   };
   const khungC = (k) => k.replace(/[가-힣]+/g, (w) => w.length < 2 ? "○" : w[0] + "○".repeat(w.length - 1)), duoi = (k) => {
     const z = k.replace(/[^가-힣]/g, "");
     return /니다$|니까$/.test(z) ? "đuôi -ㅂ니다" : /[요죠]$/.test(z) ? "đuôi -요" : /다$/.test(z) ? "đuôi -다" : "không có 요";
+  };
+  let dD = 0;
+  const cauMoi = () => {
+    const s = S.s;
+    s.cho = null;
+    s.dr = "";
+    s.han = Date.now() + hanD(s.q[s.i]) * 1e3;
+    dichT();
+  };
+  function traD(a) {
+    const s = S.s, q = s.q[s.i];
+    if (s.cho || s.xong) return;
+    clearInterval(dD);
+    const ok = !!a && dungCau_(mx(q).c, a) == 1;
+    s.kq.push({ i: q, a, ok });
+    vui(ok);
+    if (!ok) mark(mx(q).g, 2);
+    const sai = s.kq.filter((x) => !x.ok).length, qua2 = sai > s.q.length * SAIMAX;
+    if (ok && s.i < s.q.length - 1) {
+      s.i++;
+      s.dung = 1;
+      return cauMoi();
+    }
+    s.dung = 0;
+    if (!ok) {
+      s.cho = { a, qua: qua2 };
+      return dichT();
+    }
+    xongD();
+  }
+  function tiepD() {
+    const s = S.s;
+    if (s.cho.qua) {
+      s.lai++;
+      s.q = shuf(s.q);
+      s.i = 0;
+      s.kq = [];
+      s.dung = 0;
+      return cauMoi();
+    }
+    if (++s.i >= s.q.length) return xongD();
+    cauMoi();
+  }
+  function xongD() {
+    const s = S.s;
+    clearInterval(dD);
+    s.cho = null;
+    s.xong = Date.now();
+    s.d = Math.floor(s.kq.filter((x) => x.ok).length * 100 / s.q.length) / 10;
+    if (s.d == 10) phaoHoa();
+    nopD(s);
+    dichT();
+  }
+  function dichT() {
+    var _a2;
+    clearInterval(dD);
+    if (!S.s) {
+      const o = sv[key()];
+      if (((_a2 = o == null ? void 0 : o.q) == null ? void 0 : _a2.length) && o.q.every(mx)) S.s = o;
+    }
+    const s = S.s, B = $("box");
+    if (!s) {
+      const n2 = Math.min(SOCAU, khoD()), d = DM[S.r + "-dg"];
+      B.innerHTML = `<div class="q"><div class="fin"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-g"/></svg><div><h2>Kiểm tra dịch ${n2} câu</h2><p>Dịch Việt sang Hàn, dùng ngữ pháp của bài. Câu lấy từ ví dụ trong phần Ngữ pháp${khoD() > n2 ? `, mỗi lượt ${n2} câu trong ${khoD()} câu` : ""}.</p>${d ? `<p>Điểm lần trước: <b>${so(d.d)}</b>, cao nhất: <b>${so(d.c)}</b></p>` : ""}</div></div><p class="tip"><b>Luật:</b> phải viết giống câu ví dụ đã học, không tính dấu cách và dấu câu. Mỗi câu có 45 giây trở lên. Sai thì xem đáp án rồi làm câu tiếp. Sai trên ${SAIMAX * 100}% số câu thì phải dịch lại từ câu 1.</p><div class="row"><button class="pri" id="bdd">Bắt đầu dịch</button></div></div>`;
+      $("bdd").onclick = () => {
+        S.s = { q: bocD(), i: 0, kq: [], lai: 0, t0: Date.now(), nop: Date.now().toString(36) + Math.random().toString(36).slice(2, 10), v: 0 };
+        cauMoi();
+        scrollTo(0, $("kinds").offsetTop - 80);
+      };
+      return;
+    }
+    keep();
+    if (s.xong) return ketD();
+    if (!s.cho && Date.now() > s.han + 1e3) return traD("");
+    const n = s.q.length, x = mx(s.q[s.i]), sai = s.kq.filter((x2) => !x2.ok).length, z = s.cho;
+    B.innerHTML = `<div class="q"><div class="row"><span>Câu ${s.i + 1}/${n}</span><span class="g">Đúng ${s.kq.length - sai}, sai ${sai}</span><button id="nghi">Dừng</button></div><div class="pg"><i style="width:${s.i / n * 100}%"></i></div>${z ? '<i id="gio" hidden></i>' : '<div class="gio" id="gio"><b id="tg" role="timer"></b><span><i id="tgb"></i></span></div>'}${s.dung && !z ? '<div class="fb yes" style="margin:0 0 14px"><p><b>Đúng rồi!</b></p></div>' : ""}<div class="ask"><b class="cv">${esc(x.v)}</b><span>Dùng <span lang="ko">${esc(x.np)}</span> (${duoi(x.k)})</span>${z ? "" : `<span lang="ko" class="gy">${esc(khungC(x.k))}</span>`}</div>${z ? `<div class="fb no" role="status"><p><b>${z.a ? "Chưa đúng." : "Hết giờ."}</b> Đáp án: <b lang="ko">${esc(x.k)}</b> ${spk(x.k.replace(/\([^)]*\)/g, ""))}${z.a ? `<br>Em viết: <span lang="ko">${esc(z.a)}</span>` : ""}</p>${z.qua ? `<p><b>Em đã sai ${sai}/${n} câu, trên ${SAIMAX * 100}%. Em dịch lại từ câu 1 nhé.</b></p>` : ""}</div><div class="row"><button class="pri" id="td">${z.qua ? "Dịch lại từ câu 1" : s.i < n - 1 ? "Câu tiếp theo" : "Xem kết quả"}</button></div>` : `<form id="kf"><div class="row"><input type="text" id="ki" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ cả câu tiếng Hàn" aria-label="Gõ cả câu tiếng Hàn"></div><div class="row"><button class="pri">Trả lời</button></div></form>`}</div>`;
+    $("nghi").onclick = () => {
+      clearInterval(dD);
+      drop();
+      S.s = null;
+      dichT();
+    };
+    if (z) {
+      $("td").onclick = tiepD;
+      $("td").focus({ preventScroll: true });
+      return;
+    }
+    const i = $("ki");
+    i.value = s.dr || "";
+    i.oninput = () => s.dr = i.value;
+    i.focus({ preventScroll: true });
+    $("kf").onsubmit = (e) => {
+      e.preventDefault();
+      const t = i.value.trim();
+      t ? traD(t) : i.focus();
+    };
+    const lau = hanD(s.q[s.i]), chay = () => {
+      if (S.s !== s || S.kind != "g" || S.mode != "dich" || s.cho || s.xong || !$("tg")) return clearInterval(dD);
+      const c = s.han - Date.now();
+      if (c <= 0) return traD((s.dr || "").trim());
+      $("tg").textContent = Math.ceil(c / 1e3) + " giây";
+      $("tgb").style.width = c / lau / 10 + "%";
+      $("gio").classList.toggle("gap", c <= 5e3);
+    };
+    dD = setInterval(chay, 200);
+    chay();
+  }
+  function ketD() {
+    const s = S.s, n = s.q.length, sai = s.kq.filter((x) => !x.ok), het = !sai.length;
+    $("box").innerHTML = `<div class="q"><div class="fin">${het ? '<div class="cf" aria-hidden="true">' + Array.from({ length: 18 }, (_, i) => `<i style="left:${i * 5.6 + 2}%;background:${["#ffeaa3", "#ffb6d2", "#bff2dc", "#c2e3ff", "#cdb8ff"][i % 5]};animation-delay:${i % 6 * 0.12}s"></i>`).join("") + "</div>" : ""}<svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-${s.d >= 7 ? "m" : "buon"}"/></svg><div><p class="big">${so(s.d)}</p><p>${het ? `Em dịch đúng hết ${n} câu!` : `Đúng ${n - sai.length}/${n} câu`}</p><p>${s.lai ? `Dịch lại từ câu 1: ${s.lai} lần` : "Không phải dịch lại lần nào"}</p><p>${tg(s.xong - s.t0)}</p></div></div>${baoD(s)}<div class="row"><button class="pri" id="lai">${khoD() > n ? "Lượt mới, câu khác" : "Kiểm tra lần nữa"}</button></div>
+ ${sai.length ? `<h2>Câu cần ôn lại</h2>${sai.map((z) => {
+      const x = mx(z.i);
+      return `<div class="li"><div lang="ko"><b>${esc(x.k)}</b><small>${esc(x.np)}</small></div><div>${esc(x.v)}<small>${z.a ? `Em viết: <span lang="ko">${esc(z.a)}</span>` : "Hết giờ"}</small></div><div class="bt">${spk(x.k.replace(/\([^)]*\)/g, ""))}</div></div>`;
+    }).join("")}` : ""}</div>`;
+    $("lai").onclick = () => {
+      drop();
+      S.s = null;
+      dichT();
+    };
+    if ($("gl")) $("gl").onclick = () => {
+      s.gui = 0;
+      ketD();
+      guiCho();
+    };
+  }
+  let DM = {};
+  const so = (n) => String(n).replace(".", ","), tg = (ms) => {
+    const t = Math.max(1, Math.round(ms / 1e3));
+    return (t > 59 ? Math.floor(t / 60) + " phút " : "") + t % 60 + " giây";
+  };
+  const han = (l) => l.han ? ` Hạn nộp: ${ngv(l.han)}${l.han < NAY ? ", bài nộp bây giờ sẽ ghi là trễ" : ""}.` : "";
+  const GIAY = (q) => q.ty ? 30 : 20, amt = (k) => k.replace(/\([^)]*\)/g, "").replace(/[^가-힣]/g, "").length;
+  const plan = () => {
+    const v = shuf(set("v")), m = Math.ceil(v.length / 2), a = [...v].sort((x, y) => (amt(y.k) > 10) - (amt(x.k) > 10));
+    return shuf([...a.slice(0, m).map((x) => {
+      const q = mk(x, "kv");
+      return { id: x.id, o: q.o };
+    }), ...a.slice(m).map((x) => ({ id: x.id, ty: 1 }))]);
   };
   let dh = 0;
   const vaoCau = () => {
@@ -1536,13 +1927,14 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     if (!vang) {
       s.lai++;
       if (ly == "sai" || ly == "gio") {
+        vui(0);
         const z = (_d2 = (_b2 = s.sai)[_c2 = q.id]) != null ? _d2 : _b2[_c2] = { n: 0, t: "" };
         z.n++;
         z.t = t;
-        mark(q.id.split("~")[0], 2);
+        mark(q.id, 2);
       }
     }
-    s.q = plan(s);
+    s.q = plan();
     if (s.q[0].id == q.id && s.q.length > 1) s.q.push(s.q.shift());
     s.i = 0;
     s.cur = [];
@@ -1558,9 +1950,10 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     const s = S.s, q = s.q[s.i];
     if (s.nghi || s.xong || Date.now() < s.han - GIAY(q) * 1e3 + 250) return;
     if (Date.now() > s.han + 300) return truot("gio");
-    if (!(q.ty == 2 ? dungCau_(mx(q.id).c, a) == 1 : q.ty ? right(M.get(q.id), a)[0] : a == q.id)) return truot("sai", t);
+    if (!(q.ty ? right(M.get(q.id), a)[0] : a == q.id)) return truot("sai", t);
+    vui(1);
     s.tb = null;
-    s.cur.push({ i: q.id, g: q.ty || 0, a });
+    s.cur.push({ i: q.id, g: q.ty ? 1 : 0, a });
     if (s.cur.length > s.best.length) s.best = [...s.cur];
     s.i++;
     if (s.i >= s.q.length) xongKT();
@@ -1572,22 +1965,22 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     s.nghi = null;
     s.xong = Date.now();
     s.d = Math.floor(s.best.length * 100 / s.q.length) / 10;
+    if (s.d == 10) phaoHoa();
     nopBai(s, 1);
     test();
   }
   function test() {
     if (!S.s) {
       const o = old();
-      if (o) S.s = o;
+      if (o && !o.m) S.s = o;
     }
     const s = S.s;
     if (!s) {
-      const co = set("v").length, w = coCau() ? Math.min(KTU, co) : co, m = Math.ceil(w / 2), cd = soCau(), n2 = w + cd, d = DM[S.r];
-      if (!n2) return $("box").innerHTML = '<p class="row">Chưa có gì ở đây để kiểm tra.</p>';
-      $("box").innerHTML = `<div class="q"><div class="fin"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-g"/></svg><div><h2>Kiểm tra ${n2} câu</h2>${w ? `<p>${w} từ${w < co ? ` ngẫu nhiên trong ${co} từ của bài` : ""}: ${m} câu chọn nghĩa (20 giây)${w > m ? `, ${w - m} câu gõ từ tiếng Hàn (30 giây)` : ""}.</p>` : ""}${cd ? `<p>${cd} câu ngữ pháp: dịch Việt sang Hàn, mỗi ngữ pháp ${KCAU} câu lấy từ ví dụ trong phần Ngữ pháp, mỗi câu 45 giây trở lên. Phải viết giống câu ví dụ đã học.</p>` : ""}${d ? `<p>Điểm lần trước: <b>${so(d.d)}</b>, cao nhất: <b>${so(d.c)}</b></p>` : ""}</div></div><p class="tip"><b>Luật:</b> trả lời đúng thì qua câu mới ngay. Sai hoặc hết giờ thì tự về câu 1 và các câu được xáo lại. Đúng liên tiếp hết ${n2} câu là được 10 điểm.</p><p style="margin-top:14px">${ME.co ? `<span data-tk>${loiTK()}</span> Kết quả này không ghi vào phần Kết quả của lớp.` : "Điểm và các từ sai được tự động gửi cho cô trong lúc em làm." + han(bai(S.r))}</p><div class="row"><button class="pri" id="bd">Bắt đầu làm bài</button></div></div>`;
+      const n2 = set("v").length, m = Math.ceil(n2 / 2), d = DM[S.r];
+      if (!n2) return $("box").innerHTML = '<p class="row">Chưa có từ vựng nào ở đây để kiểm tra.</p>';
+      $("box").innerHTML = `<div class="q"><div class="fin"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-g"/></svg><div><h2>Kiểm tra ${n2} từ</h2><p>${m} câu Hàn sang Việt, chọn đáp án, mỗi câu 20 giây.</p>${n2 > m ? `<p>${n2 - m} câu Việt sang Hàn, gõ từ, mỗi câu 30 giây.</p>` : ""}${d ? `<p>Điểm lần trước: <b>${so(d.d)}</b>, cao nhất: <b>${so(d.c)}</b></p>` : ""}</div></div><p class="tip"><b>Luật:</b> trả lời đúng thì qua câu mới ngay. Sai hoặc hết giờ thì tự về câu 1 và các câu được xáo lại. Đúng liên tiếp hết ${n2} câu là được 10 điểm.</p><p style="margin-top:14px">${ME.co ? `<span data-tk>${loiTK()}</span> Kết quả này không ghi vào phần Kết quả của lớp.` : "Điểm và các từ sai được tự động gửi cho cô trong lúc em làm." + han(bai(S.r))}</p><div class="row"><button class="pri" id="bd">Bắt đầu làm bài</button></div></div>`;
       $("bd").onclick = () => {
-        const z = chon();
-        S.s = { q: plan(z), ...z, m: coCau() ? 1 : 0, i: 0, cur: [], best: [], sai: {}, lai: 0, t0: Date.now(), nop: Date.now().toString(36) + Math.random().toString(36).slice(2, 10), v: 0 };
+        S.s = { q: plan(), i: 0, cur: [], best: [], sai: {}, lai: 0, t0: Date.now(), nop: Date.now().toString(36) + Math.random().toString(36).slice(2, 10), v: 0 };
         vaoCau();
         scrollTo(0, $("kinds").offsetTop - 80);
       };
@@ -1605,8 +1998,8 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
       $("nop").onclick = xongKT;
       return;
     }
-    const q = s.q[s.i], x = mx(q.id), tb = s.tb && mx(s.tb.id);
-    $("box").innerHTML = `<div class="q"><div class="row"><span>Câu ${s.i + 1}/${n}</span><span class="g">Xa nhất ${s.best.length}/${n}</span><button id="nghi">Dừng</button></div><div class="pg"><i style="width:${s.i / n * 100}%"></i></div><div class="gio" id="gio"><b id="tg" role="timer"></b><span><i id="tgb"></i></span></div>${s.tb && !s.i ? `<div class="fb no" style="margin:0 0 14px"><p><b>${s.tb.ly == "sai" ? "Sai" : "Hết giờ"} ở câu ${s.tb.i + 1}, em về câu 1.</b> Đáp án: <span lang="ko">${esc(tb.k)}</span>${tb.c ? " = " : ": "}${esc(tb.v)}${tb.c && s.tb.t ? `<br>Em gõ: <span lang="ko">${esc(s.tb.t)}</span>` : ""}</p></div>` : ""}<div class="ask">${q.ty == 2 ? `<b class="cv">${esc(x.v)}</b><span>Dịch sang tiếng Hàn, dùng <span lang="ko">${esc(x.np)}</span> (${duoi(x.k)})</span><span lang="ko" class="gy">${esc(khungC(x.k))}</span>` : q.ty ? `<b>${esc(x.v)}</b><span>Gõ từ tiếng Hàn (${esc([x.t, amt(x.k) + " âm tiết"].filter(Boolean).join(", "))})</span>` : `<b lang="ko">${esc(x.k)}</b><span>Từ này có nghĩa là gì?</span>`}</div>${q.ty ? `<form id="kf"><div class="row"><input type="text" id="ki" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${q.ty == 2 ? "Gõ cả câu tiếng Hàn" : "Gõ tiếng Hàn"}" aria-label="${q.ty == 2 ? "Gõ cả câu tiếng Hàn" : "Gõ từ tiếng Hàn"}"></div><div class="row"><button class="pri">Trả lời</button></div></form>` : `<div class="op">${q.o.map((o, i) => `<button data-o="${i}">${i + 1}. ${esc(M.get(o).v)}</button>`).join("")}</div>`}</div>`;
+    const q = s.q[s.i], x = M.get(q.id);
+    $("box").innerHTML = `<div class="q"><div class="row"><span>Câu ${s.i + 1}/${n}</span><span class="g">Xa nhất ${s.best.length}/${n}</span><button id="nghi">Dừng</button></div><div class="pg"><i style="width:${s.i / n * 100}%"></i></div><div class="gio" id="gio"><b id="tg" role="timer"></b><span><i id="tgb"></i></span></div>${s.tb && !s.i ? `<div class="fb no" style="margin:0 0 14px"><p><b>${s.tb.ly == "sai" ? "Sai" : "Hết giờ"} ở câu ${s.tb.i + 1}, em về câu 1.</b> Đáp án: <span lang="ko">${esc(M.get(s.tb.id).k)}</span>: ${esc(M.get(s.tb.id).v)}</p></div>` : ""}<div class="ask">${q.ty ? `<b>${esc(x.v)}</b><span>Gõ từ tiếng Hàn (${esc([x.t, amt(x.k) + " âm tiết"].filter(Boolean).join(", "))})</span>` : `<b lang="ko">${esc(x.k)}</b><span>Từ này có nghĩa là gì?</span>`}</div>${q.ty ? `<form id="kf"><div class="row"><input type="text" id="ki" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ tiếng Hàn" aria-label="Gõ từ tiếng Hàn"></div><div class="row"><button class="pri">Trả lời</button></div></form>` : `<div class="op">${q.o.map((o, i) => `<button data-o="${i}">${i + 1}. ${esc(M.get(o).v)}</button>`).join("")}</div>`}</div>`;
     $("nghi").onclick = () => truot("dung");
     $("box").querySelectorAll("[data-o]").forEach((b) => b.onclick = () => {
       const o = q.o[+b.dataset.o];
@@ -1641,9 +2034,9 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     const ng = new Date(s.xong), ngay = ng.toLocaleDateString("vi-VN") + " " + ng.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
     $("box").innerHTML = `<div class="q"><div class="fin">${het ? '<div class="cf" aria-hidden="true">' + Array.from({ length: 18 }, (_, i) => `<i style="left:${i * 5.6 + 2}%;background:${["#ffeaa3", "#ffb6d2", "#bff2dc", "#c2e3ff", "#cdb8ff"][i % 5]};animation-delay:${i % 6 * 0.12}s"></i>`).join("") + "</div>" : ""}<svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-${s.d >= 7 ? "m" : "buon"}"/></svg><div><p class="big">${so(s.d)}</p><p>${het ? `Em đã qua hết ${n} câu!` : `Đúng liên tiếp ${b}/${n} câu`}</p><p>${s.lai ? `Quay về câu 1: ${s.lai} lần` : "Không phải quay lại lần nào"}</p><p>${tg(s.xong - s.t0)}, ${esc(ngay)}</p></div></div>
  <div class="row"><button id="lai" ${s.gui ? s.gui == 2 ? "disabled" : "" : "disabled"}>Kiểm tra lần nữa</button></div><div role="status" class="fb ${s.gui == 1 ? "yes" : s.gui && s.gui < 4 ? "no" : "cl"}"><p>${s.gui == 4 ? `<span data-tk>${loiTK()}</span>` : s.gui == 1 ? "Đã gửi kết quả cho cô." : s.gui == 3 ? esc(s.loi) : s.gui ? esc(s.loi) + " Bài của em vẫn còn trên máy này, đừng làm lại." : "Đang gửi kết quả cho cô, em đừng đóng trang nhé…"}</p>${s.gui == 2 ? '<div class="row"><button class="pri" id="gl">Gửi lại</button></div>' : ""}</div>
- ${sai.length ? `<h2>Từ và câu cần ôn lại</h2><p>Các từ và ngữ pháp này đã vào danh sách Chưa thuộc.</p>${sai.map(([id, z]) => {
-      const x = mx(id);
-      return `<div class="li"><div lang="ko"><b>${esc(x.k)}</b><small>${esc(x.np || x.p || "")}</small></div><div>${esc(x.v)}<small>Sai ${z.n} lần${z.t ? ", em trả lời: " + esc(z.t) : ", hết giờ"}</small></div><div class="bt">${spk(x.k)}</div></div>`;
+ ${sai.length ? `<h2>Từ cần ôn lại</h2><p>Các từ này đã vào danh sách Chưa thuộc.</p>${sai.map(([id, z]) => {
+      const x = M.get(id);
+      return `<div class="li"><div lang="ko"><b>${esc(x.k)}</b><small>${esc(x.p || "")}</small></div><div>${esc(x.v)}<small>Sai ${z.n} lần${z.t ? ", em trả lời: " + esc(z.t) : ", hết giờ"}</small></div><div class="bt">${spk(x.k)}</div></div>`;
     }).join("")}` : ""}</div>`;
     $("lai").onclick = () => {
       again();
@@ -1657,7 +2050,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
   const hang = () => doc("cho", []), datHang = (a) => LS.set(kk("cho"), JSON.stringify(a));
   let dangGui = null;
   const guiCho = () => dangGui != null ? dangGui : dangGui = (async () => {
-    var _a2;
+    var _a2, _b2;
     const toi = ME == null ? void 0 : ME.ma;
     let b;
     while ((ME == null ? void 0 : ME.ma) == toi && (b = hang()[0])) {
@@ -1670,7 +2063,11 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
       if ((ME == null ? void 0 : ME.ma) != toi) break;
       const tam = loi && ["DN", "BAN", "MANG"].includes(loi.ma);
       if (!tam) datHang(hang().filter((x) => x.nop != b.nop || x.v != b.v));
-      if (r) DM[b.id] = r.diem;
+      if (r) {
+        const tk = khoaB();
+        DM[b.id + (b.kieu == 6 ? "-dg" : "")] = r.diem;
+        moKhoa(tk);
+      }
       for (const o of [S.s, ...Object.values(sv)]) if ((o == null ? void 0 : o.nop) == b.nop && (o.v || 0) == (b.v || 0)) {
         o.gui = r ? 1 : tam ? 2 : 3;
         o.loi = (loi == null ? void 0 : loi.loi) || "";
@@ -1678,6 +2075,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
       }
       store();
       if (((_a2 = S.s) == null ? void 0 : _a2.nop) == b.nop && S.s.xong && S.kind == "t") laT(S.r) ? testT() : ket();
+      if (((_b2 = S.s) == null ? void 0 : _b2.nop) == b.nop && S.s.xong && S.kind == "g" && S.mode == "dich") ketD();
       if (S.r == "@giao") giao();
       else if (!S.r) home();
       if (tam) break;
@@ -1699,7 +2097,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     }
     s.v++;
     s.gui = 0;
-    datHang([...hang().filter((x) => x.nop != s.nop), { id: S.r, nop: s.nop, v: s.v, kieu: s.m ? 5 : 3, n: s.q.length, giay: Math.round(((s.xong || Date.now()) - s.t0) / 1e3), lai: s.lai, tl: s.best, sai: Object.entries(s.sai).map(([i, z]) => ({ i, n: z.n, t: z.t })) }]);
+    datHang([...hang().filter((x) => x.nop != s.nop), { id: S.r, nop: s.nop, v: s.v, kieu: 3, n: s.q.length, giay: Math.round(((s.xong || Date.now()) - s.t0) / 1e3), lai: s.lai, tl: s.best, sai: Object.entries(s.sai).map(([i, z]) => ({ i, n: z.n, t: z.t })) }]);
     const toi = ME.ma, di = () => {
       clearTimeout(hg);
       hg = 0;
@@ -1710,6 +2108,25 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     if (het || ((_b2 = s.tb) == null ? void 0 : _b2.ly) == "dung" || Date.now() - luc > 6e4) di();
     else if (!hg) hg = setTimeout(di, 6e4);
   }
+  function nopD(s) {
+    var _a2;
+    const k = S.r + "-dg";
+    if (ME.co || KT < 3) {
+      s.gui = ME.co ? 4 : 5;
+      DM[k] = { d: s.d, c: Math.max(s.d, ((_a2 = DM[k]) == null ? void 0 : _a2.c) || 0) };
+      if (ME.co) {
+        LS.set(kk("diem"), JSON.stringify(DM));
+        clearTimeout(dg);
+        setTimeout(gui2);
+      }
+      return;
+    }
+    s.v++;
+    s.gui = 0;
+    datHang([...hang().filter((x) => x.nop != s.nop), { id: S.r, nop: s.nop, v: s.v, kieu: 6, giay: Math.round((s.xong - s.t0) / 1e3), lai: s.lai, tl: s.kq.map((z) => ({ i: z.i, a: z.a })) }]);
+    dangGui ? dangGui.then(guiCho) : guiCho();
+  }
+  const baoD = (s) => s.gui == 5 ? '<p class="mo2">Kết quả này chưa gửi được cho cô vì máy chủ đang chạy bản cũ.</p>' : s.gui == 4 ? `<p class="mo2"><span data-tk>${loiTK()}</span></p>` : baoT(s);
   let DK = /* @__PURE__ */ new Set();
   function nopT(s, het) {
     var _a2;
@@ -1863,10 +2280,12 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     $("box").querySelectorAll("[data-c]").forEach((b) => b.onclick = () => {
       if (!s.k) return;
       if (s.k == b.dataset.c) {
+        vui(1);
         s.d.push(s.k);
         s.k = null;
         match();
       } else {
+        vui(0);
         miss(s.k);
         b.classList.add("x");
         setTimeout(() => b.classList.remove("x"), 500);
@@ -1896,7 +2315,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     $("co").classList.add("ban");
     try {
       const r = await goi(viec, y);
-      Object.assign(CO, { lop: r.lop, hs: r.hs, giao: r.giao, nay: r.nay });
+      Object.assign(CO, { lop: r.lop, hs: r.hs, giao: r.giao, nay: r.nay, khoa: r.khoa });
       TC.tb = typeof tb == "function" ? tb(r.moi) : tb;
       TC.loi = 0;
       return true;
@@ -1972,13 +2391,14 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     const can = CO.giao.filter((g) => g.p.includes("t") && g.han && g.han <= den).map((g) => ({ ...g, ...tk(g) })).filter((g) => g.thieu.length).sort((a, b) => a.han.localeCompare(b.han)), tre = can.filter((g) => g.han < CO.nay), sap = can.filter((g) => g.han >= CO.nay);
     const dong = (g) => `<div class="li tq"><div><b>${esc(tenB(g.id))}</b><small>Lớp ${esc(g.lop)}</small></div><div>${g.han == CO.nay ? "Hạn hôm nay" : "Hạn " + thu(g.han) + " " + ngv(g.han)}<small>Chưa qua hết: ${esc(g.thieu.slice(0, 6).join(", "))}${g.thieu.length > 6 ? ` và ${g.thieu.length - 6} em nữa` : ""}</small></div><div class="bt"><button data-xem="kq" data-l="${esc(g.lop)}">Xem kết quả</button></div></div>`, ds = (a, t) => a.length ? `<h2>${t}</h2>${a.slice(0, 8).map(dong).join("")}${a.length > 8 ? `<p class="mo">Còn ${a.length - 8} bài khác, xem trong từng lớp bên dưới.</p>` : ""}` : "";
     return `${ds(sap, "Đến hạn trong 7 ngày tới")}${ds(tre, "Quá hạn, còn em chưa qua hết")}<h2>Các lớp</h2><div class="lops">${CO.lop.map((l) => {
+      var _a3;
       const hs = hsL(l), gi = giaoCua(l), q = /* @__PURE__ */ new Map();
       gi.forEach((g) => {
         const b = CO.muc.find((b2) => b2.id == g.id);
         if (b) q.set(b.q, (q.get(b.q) || 0) + 1);
       });
       const ke = gi.filter((g) => g.han >= CO.nay && g.han).sort((a, b) => a.han.localeCompare(b.han))[0], kh = gi.filter((g) => !g.han).length;
-      return `<div class="ct"><h3>${esc(l)}</h3><p>${hs.length ? hs.length + " học sinh" : "Chưa có học sinh"}. ${gi.length ? "Đang giao " + [...q].map(([a, n]) => `${n} bài ${esc(a)}`).join(", ") + "." : "Chưa giao bài nào."}</p>${gi.length ? `<p class="mo">${ke ? `Hạn gần nhất: ${ke.han == CO.nay ? "hôm nay" : thu(ke.han) + " " + ngv(ke.han)}, ${esc(tenB(ke.id))}.` : "Không có hạn nào sắp tới."}${kh ? ` ${kh} bài chưa đặt hạn.` : ""}</p>
+      return `<div class="ct"><h3>${esc(l)}</h3><p>${hs.length ? hs.length + " học sinh" : "Chưa có học sinh"}. ${((_a3 = CO.khoa) == null ? void 0 : _a3.includes(l)) ? "🔒 Đang khóa bài theo thứ tự. " : ""}${gi.length ? "Đang giao " + [...q].map(([a, n]) => `${n} bài ${esc(a)}`).join(", ") + "." : "Chưa giao bài nào."}</p>${gi.length ? `<p class="mo">${ke ? `Hạn gần nhất: ${ke.han == CO.nay ? "hôm nay" : thu(ke.han) + " " + ngv(ke.han)}, ${esc(tenB(ke.id))}.` : "Không có hạn nào sắp tới."}${kh ? ` ${kh} bài chưa đặt hạn.` : ""}</p>
   <details data-mo="${esc(l)}" ${TC.mo[l] ? "open" : ""}><summary>Xem từng bài đã giao</summary><div class="bg"><table><thead><tr><th>Bài</th><th>Được làm</th><th>Hạn nộp</th><th>Đã qua hết</th><th>Điểm trung bình</th></tr></thead><tbody>${gi.map((g) => {
         const t = g.p.includes("t"), k = tk(g);
         return `<tr><th>${esc(tenB(g.id))}</th><td>${PH.filter((p) => g.p.includes(p[0])).map((p) => p[1]).join(", ")}</td><td>${g.han ? thu(g.han) + " " + ngv(g.han) : "Không có hạn"}</td><td>${t ? `${k.qua}/${k.n} em` : "Không kiểm tra"}</td><td>${k.tb == null ? "" : so(k.tb)}</td></tr>`;
@@ -2017,17 +2437,17 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     const gi = gt.filter((g) => qc(g) == TC.kq), nut = '<div class="row"><button id="moi">Cập nhật kết quả mới</button></div>';
     if (!hs.length) return '<p class="row">Lớp này chưa có học sinh. Vào "Lớp và học sinh" để thêm.</p>';
     if (!gi.length) return '<p class="row">Lớp này chưa được giao bài kiểm tra nào. Vào "Giao bài" để giao.</p>' + nut;
-    const lay = (m, i) => CO.kq.filter((r) => r.ma == m && r.id == i);
+    const lay = (m, i) => CO.kq.filter((r) => r.ma == m && r.id == i), goc = (i) => i.replace(/-dg$/, "");
     let xem = "";
     if (TC.ct) {
       const [m, i] = TC.ct.split("|"), a = lay(m, i), h = hs.find((h2) => h2.ma == m);
-      if (h) xem = `<div class="ct" id="ct"><h2>${esc(h.ten)}, ${esc(tenB(i))}</h2>${a.length ? [...a].reverse().map((r, j) => `<div class="lan"><p>${laT(r.id) ? `<b>Set ${a.length - j}: đã qua kiểm tra ${r.dung}/${r.n} mục</b>` : `<b>Lần ${a.length - j}: ${so(r.d)} điểm</b>, đúng ${r.tg.includes("quay về") ? "liên tiếp " : ""}${r.dung}/${r.n} câu`}${r.tre ? ", nộp trễ" : ""}</p><p class="mo">${esc(giov(r.luc))}, làm trong ${esc(r.tg)}. ${[r.tv && "Từ vựng " + r.tv, r.np && "ngữ pháp " + r.np].filter(Boolean).map(esc).join(", ")}</p>${r.sai && r.tg.includes("quay về") ? "<p>Từ sai trong lúc làm:</p>" : ""}${r.sai ? `<ul>${docSai(r.sai).sort((a2, b) => b.n - a2.n).map((z) => `<li><b lang="ko">${esc(z.k)}</b>: sai ${z.n} lần, ${esc(z.t)}</li>`).join("")}</ul>` : "<p>Không sai câu nào.</p>"}</div>`).join("") : "<p>Em này chưa nộp bài.</p>"}</div>`;
+      if (h) xem = `<div class="ct" id="ct"><h2>${esc(h.ten)}, ${esc(tenB(i))}</h2>${a.length ? [...a].reverse().map((r, j) => `<div class="lan"><p>${laT(r.id) ? `<b>Set ${a.length - j}: đã qua kiểm tra ${r.dung}/${r.n} mục</b>` : `<b>Lần ${a.length - j}: ${so(r.d)} điểm</b>, đúng ${r.tg.includes("quay về") ? "liên tiếp " : ""}${r.dung}/${r.n} câu`}${r.tre ? ", nộp trễ" : ""}</p><p class="mo">${esc(giov(r.luc))}, làm trong ${esc(r.tg)}. ${[r.tv && "Từ vựng " + r.tv, r.np && "ngữ pháp " + r.np].filter(Boolean).map(esc).join(", ")}</p>${r.sai && r.tg.includes("quay về") ? "<p>Từ sai trong lúc làm:</p>" : ""}${r.sai ? `<ul>${docSai(r.sai).sort((a2, b) => b.n - a2.n).map((z) => `<li><b lang="ko">${esc(z.k)}</b>: sai ${z.n} lần, ${esc(z.t)}</li>`).join("")}</ul>` : "<p>Không sai câu nào.</p>"}</div>`).join("") : "<p>Em này chưa nộp bài kiểm tra.</p>"}${((dg2) => dg2.length ? `<h3>Dịch câu ngữ pháp</h3>${[...dg2].reverse().map((r, j) => `<div class="lan"><p><b>Lượt ${dg2.length - j}: ${so(r.d)} điểm</b>, dịch đúng ${r.dung}/${r.n} câu${r.tre ? ", nộp trễ" : ""}</p><p class="mo">${esc(giov(r.luc))}, làm trong ${esc(r.tg)}</p>${r.sai ? `<ul>${docSai(r.sai).map((z) => `<li><b lang="ko">${esc(z.k)}</b>: ${esc(z.t)}</li>`).join("")}</ul>` : "<p>Không sai câu nào.</p>"}</div>`).join("")}` : "")(lay(m, i + "-dg"))}</div>`;
     }
     const tu2 = /* @__PURE__ */ new Map();
     for (const r of CO.kq) {
-      if (!hs.some((h) => h.ma == r.ma) || !gi.some((g) => g.id == r.id) || TC.bai && TC.bai != r.id) continue;
+      if (!hs.some((h) => h.ma == r.ma) || !gi.some((g) => g.id == goc(r.id)) || TC.bai && TC.bai != goc(r.id)) continue;
       for (const z of docSai(r.sai)) {
-        const k = r.id + "|" + z.k, o = tu2.get(k) || { k: z.k, id: r.id, n: 0, em: {} };
+        const k = goc(r.id) + "|" + z.k, o = tu2.get(k) || { k: z.k, id: goc(r.id), n: 0, em: {} };
         o.n += z.n;
         o.em[r.ma] = (o.em[r.ma] || 0) + z.n;
         tu2.set(k, o);
@@ -2036,8 +2456,8 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     const ts = [...tu2.values()].sort((a, b) => Object.keys(b.em).length - Object.keys(a.em).length || b.n - a.n), tm = (m) => hs.find((h) => h.ma == m).ten;
     xem += `<h2>Từ các em hay sai</h2><label for="lb">Xem bài</label><select id="lb"><option value="">Tất cả bài</option>${gi.map((g) => `<option value="${esc(g.id)}" ${g.id == TC.bai ? "selected" : ""}>${esc(tenB(g.id))}</option>`).join("")}</select>${ts.length ? `<div class="ts">${ts.slice(0, TC.het ? 999 : 30).map((o) => `<div class="li tq"><div><b lang="ko">${esc(o.k)}</b><small>${esc(tenB(o.id))}</small></div><div>${Object.keys(o.em).length} em, sai ${o.n} lần<small>${Object.entries(o.em).sort((a, b) => b[1] - a[1]).map(([m, n]) => esc(tm(m)) + " " + n + " lần").join(", ")}</small></div></div>`).join("")}</div>${ts.length > 30 && !TC.het ? `<div class="row"><button id="th">Xem hết ${ts.length} từ</button></div>` : ""}` : '<p class="row">Chưa có từ nào sai.</p>'}`;
     return `${qs.length > 1 ? `<label for="lq">Quyển</label><select id="lq">${qs.map((q) => `<option ${q == TC.kq ? "selected" : ""}>${esc(q)}</option>`).join("")}</select>` : ""}<p class="row mo">${laT(gi[0].id) ? "Mỗi ô là số mục em đã trả lời đúng trong bài kiểm tra trên tổng số mục của bài." : "Mỗi ô là điểm cao nhất của em ở bài đó."} Bấm vào ô để xem từng lần làm và các câu sai.</p><div class="bg"><table><thead><tr><th>Học sinh</th>${gi.map((g) => `<th>${esc(tenB(g.id))}${g.han ? `<small>hạn ${ngv(g.han)}</small>` : ""}</th>`).join("")}</tr></thead><tbody>${hs.map((h) => `<tr><th>${esc(h.ten)}</th>${gi.map((g) => {
-      const a = lay(h.ma, g.id), c = a.length ? Math.max(...a.map((r) => r.d)) : null, k = h.ma + "|" + g.id, tr = c == null && g.han && g.han < CO.nay;
-      return `<td><button data-ct="${esc(k)}" aria-pressed="${k == TC.ct}" class="${c == null ? tr ? "no" : "cl" : c >= 7 ? "yes" : laT(g.id) ? "cl" : "no"}">${c == null ? tr ? "Quá hạn" : "Chưa làm" : laT(g.id) ? `${Math.max(...a.map((r) => r.dung))}/${a[a.length - 1].n}<small>${a.length} set</small>` : so(c) + (a.length > 1 ? `<small>${a.length} lần</small>` : "")}</button></td>`;
+      const a = lay(h.ma, g.id), dg2 = lay(h.ma, g.id + "-dg"), c = a.length ? Math.max(...a.map((r) => r.d)) : null, k = h.ma + "|" + g.id, tr = c == null && g.han && g.han < CO.nay;
+      return `<td><button data-ct="${esc(k)}" aria-pressed="${k == TC.ct}" class="${c == null ? tr ? "no" : "cl" : c >= 7 ? "yes" : laT(g.id) ? "cl" : "no"}">${c == null ? tr ? "Quá hạn" : "Chưa làm" : laT(g.id) ? `${Math.max(...a.map((r) => r.dung))}/${a[a.length - 1].n}<small>${a.length} set</small>` : so(c) + (a.length > 1 ? `<small>${a.length} lần</small>` : "")}${dg2.length ? `<small>Dịch: ${so(Math.max(...dg2.map((r) => r.d)))}</small>` : ""}</button></td>`;
     }).join("")}</tr>`).join("")}</tbody></table></div>${nut}${xem}`;
   }
   function noiKQ() {
@@ -2087,7 +2507,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
   const PH = [["v", "Từ vựng"], ["g", "Ngữ pháp"], ["t", "Kiểm tra"]];
   const THU = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"], thu = (t) => t ? THU[(/* @__PURE__ */ new Date(t + "T00:00:00Z")).getUTCDay()] : "";
   function veGB() {
-    var _a2;
+    var _a2, _b2;
     const gi = giaoCua(TC.lop), qs = [...new Set(CO.muc.map((b) => b.q))];
     if (!qs.includes(TC.q)) TC.q = gi.length ? ((_a2 = CO.muc.find((b) => b.id == gi[gi.length - 1].id)) == null ? void 0 : _a2.q) || qs[0] : qs[0];
     const nhm = /* @__PURE__ */ new Map();
@@ -2098,7 +2518,8 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     });
     const nh = [...nhm];
     const co = new Set(gi.map((g) => g.id)), cq = CO.muc.filter((b) => b.q == TC.q), bo = cq[0].bo, cb = CO.muc.filter((b) => b.bo == bo), tq = cq.filter((b) => !co.has(b.id)).length, tb = cb.filter((b) => !co.has(b.id)).length;
-    return `<h2>Bài đang giao cho lớp ${esc(TC.lop)}</h2>${gi.length ? nh.map(([q, ds]) => {
+    const kl = (_b2 = CO.khoa) == null ? void 0 : _b2.includes(TC.lop);
+    return `${CO.khoa ? `<section class="kl ${kl ? "bat" : ""}"><div><h2>${kl ? "🔒 Đang khóa bài theo thứ tự" : "Khóa bài theo thứ tự"}</h2><p>${kl ? `Học sinh lớp ${esc(TC.lop)} phải qua bài trước mới mở được bài sau.` : `Lớp ${esc(TC.lop)} đang mở hết các bài đã giao.`} Bài sau tự mở khi bài trước đạt từ 90% ở cả kiểm tra từ vựng và kiểm tra dịch ngữ pháp. Chỉ áp dụng cho SNU và Tổng Hợp, tính riêng từng quyển.</p></div><button class="${kl ? "" : "pri"}" id="kl">${kl ? "Tắt khóa" : "Bật khóa cho lớp này"}</button></section>` : ""}<h2>Bài đang giao cho lớp ${esc(TC.lop)}</h2>${gi.length ? nh.map(([q, ds]) => {
       var _a3;
       return `<details class="nq" data-nq="${esc(q)}" ${((_a3 = TC.nq) != null ? _a3 : nh.length == 1 ? nh[0][0] : TC.q) == q ? "open" : ""}><summary>${esc(q)} <small>${ds.length} bài${ds.some((g) => g.han) ? ", " + ds.filter((g) => g.han).length + " bài có hạn" : ""}</small></summary>${ds.map((g) => {
         const b = CO.muc.find((b2) => b2.id == g.id);
@@ -2115,6 +2536,10 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
  <h2>Giao nhanh cho lớp ${esc(TC.lop)}</h2><p>Dùng phần được làm và hạn nộp đã chọn ở trên. Bài đã giao rồi thì giữ nguyên hạn cũ.</p><div class="row"><button id="gq1" ${tq ? "" : "disabled"}>${tq ? `Giao cả quyển ${esc(TC.q)} (${tq} bài)` : `Đã giao hết quyển ${esc(TC.q)}`}</button><button id="gb1" ${tb ? "" : "disabled"}>${tb ? `Giao toàn bộ bộ ${esc(bo)} (${tb} bài)` : `Đã giao hết bộ ${esc(bo)}`}</button></div>`;
   }
   function noiGB() {
+    if ($("kl")) $("kl").onclick = () => {
+      const bat = !CO.khoa.includes(TC.lop);
+      viecCo("khoalop", { lop: TC.lop, bat }, bat ? `Đã bật khóa bài cho lớp ${TC.lop}.` : `Đã tắt khóa, lớp ${TC.lop} mở hết các bài đã giao.`);
+    };
     const ck = (n) => [...$("co").querySelectorAll(`[name=${n}]:checked`)].map((i) => i.value);
     $("gq").onchange = (e) => {
       TC.q = e.target.value;
@@ -2240,9 +2665,9 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
 <div class="ban" aria-hidden="true"><svg viewBox="0 0 210 230"><use href="#nv-g"/></svg><svg viewBox="0 0 210 230"><use href="#nv-m"/></svg><svg viewBox="0 0 210 230"><use href="#nv-o"/></svg><svg viewBox="0 0 210 230"><use href="#nv-s"/></svg><svg viewBox="0 0 210 230"><use href="#nv-n"/></svg></div></div><div class="dat"></div></footer>
 <style>
 body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}main{flex:1 0 auto;width:100%}
-nav:not(#duoi){background:var(--m14);border-bottom:3px solid var(--m15)}nav:not(#duoi) .w{padding-block:10px}
-#logo{background:var(--m16);border:2px solid var(--m15);border-bottom-width:4px;border-radius:999px;padding:4px 22px 4px 8px;color:var(--m17)}#logo:hover{background:var(--m16);border-color:#b394f5}#logo svg{width:46px;height:50px;border-radius:999px;background:#ffeaa3;padding:5px 5px 0}#logo small{color:var(--m2)}
-.mn>button,.mn span>button{border-radius:999px;border:2px solid transparent;color:var(--m18)}.mn button:hover{background:var(--m16);border-color:var(--m15)}nav .mn [aria-current=page]{background:#cdb8ff;color:#3b2a6b;border-color:#b394f5}
+nav:not(#duoi){background:var(--m16);border-bottom:3px solid var(--m17)}nav:not(#duoi) .w{padding-block:10px}
+#logo{background:var(--m18);border:2px solid var(--m17);border-bottom-width:4px;border-radius:999px;padding:4px 22px 4px 8px;color:var(--m19)}#logo:hover{background:var(--m18);border-color:#b394f5}#logo svg{width:46px;height:50px;border-radius:999px;background:#ffeaa3;padding:5px 5px 0}#logo small{color:var(--m2)}
+.mn>button,.mn span>button{border-radius:999px;border:2px solid transparent;color:var(--m20)}.mn button:hover{background:var(--m18);border-color:var(--m17)}nav .mn [aria-current=page]{background:#cdb8ff;color:#3b2a6b;border-color:#b394f5}
 @media(min-width:1201px){.hero{min-height:560px}.hero>svg{left:auto;right:max(0px,calc(50% - 680px));width:1200px;height:520px}}
 footer{border:0;position:relative;margin-top:30px;background:#d9c8ff;color:#3b2a6b;overflow:hidden}footer .song{position:absolute;inset:-1px 0 auto;width:100%;height:46px;display:block}footer .song path{fill:var(--bg)}footer .w{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:end;gap:20px;padding-top:66px}
 .loi{padding-bottom:34px}.gap2{font:400 clamp(26px,3.6vw,38px)/1.2 "Jua",var(--hd)}.ten{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;margin-top:14px}.ten b{font:800 19px/1.3 var(--hd)}
@@ -2267,7 +2692,7 @@ body:has(#duoi:not([hidden])){padding-bottom:calc(66px + env(safe-area-inset-bot
 .fin{gap:12px;padding:16px}.fin svg{width:84px;height:92px}.big{font-size:52px}.bg td button{min-width:72px;padding-inline:8px}
 body:has(#gio) :is(#lh,#kinds,#duoi,footer){display:none!important}body:has(#gio){padding-bottom:0}body:has(#gio) nav:not(#duoi){position:static}body:has(#gio) main{padding-top:4px}body:has(#gio) .q>.row{margin-block:6px}body:has(#gio) .ask{min-height:96px}
 }
-.khoa{cursor:not-allowed}.bks .khoa{opacity:.5;filter:saturate(.45)}.bks .khoa:hover{transform:none}.unit.khoa h2{opacity:.6}.les button:disabled{cursor:not-allowed}.les button:disabled:hover{border-color:transparent}#chk h1{overflow-wrap:anywhere}#chk .row{margin-top:20px}#home .steps{margin-bottom:10px}.nq{border-top:1px solid var(--line)}.nq summary{padding-block:12px;cursor:pointer;font-weight:700;font-size:18px}.nq summary small{font-weight:400;color:var(--dim);font-size:14px}.hn1{display:flex;gap:18px;align-items:center;background:var(--m19);border-radius:26px;padding:18px 24px;margin-bottom:10px}.hn1 svg{width:92px;height:100px;flex:none}.hn1 small{font-size:15px;color:var(--dim);font-weight:700}#hnk{font:700 clamp(24px,4vw,34px)/1.3 var(--hd)}#cua h2.t{font-size:clamp(23px,3.4vw,32px);line-height:1.15;font-weight:800;margin-block:22px 14px}.lops{display:grid;gap:14px}.lops .ct{margin:0;padding:14px 20px 6px}.lops h3{font-size:20px}.lops summary{font-weight:700;padding-block:10px;cursor:pointer}.lops .bg{background:var(--bg)}.bg th:first-child{min-width:130px}.hs .bt{flex-wrap:wrap}@media(max-width:760px){.li.tq{grid-template-columns:1fr}}@media(max-width:760px){.li.hs{grid-template-columns:1fr}}
+.kl{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:2px solid var(--line);border-radius:22px;padding:14px 18px;margin-block:14px 20px}.kl.bat{background:var(--soft);border-color:#b394f5}.kl>div{flex:1 1 320px}.kl h2{margin:0 0 4px!important;padding:0;font-size:20px}.dk{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.dk i{font-style:normal;font-size:14px;font-weight:600;border-radius:10px;padding:3px 10px;background:var(--soft)}.dk i.yes{background:var(--goodb);color:var(--good)}.mkh{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);z-index:31;background:#ffe9a3;color:#3b2a6b;border:3px solid #54418a;border-radius:20px;padding:10px 20px;font-size:17px;width:max-content;max-width:90vw;text-align:center}.mkh b{font:400 20px/1.4 Jua,sans-serif}.gb button.khoa{opacity:.6}.khoa{cursor:not-allowed}.bks .khoa{opacity:.5;filter:saturate(.45)}.bks .khoa:hover{transform:none}.unit.khoa h2{opacity:.6}.les button:disabled{cursor:not-allowed}.les button:disabled:hover{border-color:transparent}#chk h1{overflow-wrap:anywhere}#chk .row{margin-top:20px}#home .steps{margin-bottom:10px}.nq{border-top:1px solid var(--line)}.nq summary{padding-block:12px;cursor:pointer;font-weight:700;font-size:18px}.nq summary small{font-weight:400;color:var(--dim);font-size:14px}.hn1{display:flex;gap:18px;align-items:center;background:var(--m21);border-radius:26px;padding:18px 24px;margin-bottom:10px}.hn1 svg{width:92px;height:100px;flex:none}.hn1 small{font-size:15px;color:var(--dim);font-weight:700}#hnk{font:700 clamp(24px,4vw,34px)/1.3 var(--hd)}#cua h2.t{font-size:clamp(23px,3.4vw,32px);line-height:1.15;font-weight:800;margin-block:22px 14px}.lops{display:grid;gap:14px}.lops .ct{margin:0;padding:14px 20px 6px}.lops h3{font-size:20px}.lops summary{font-weight:700;padding-block:10px;cursor:pointer}.lops .bg{background:var(--bg)}.bg th:first-child{min-width:130px}.hs .bt{flex-wrap:wrap}@media(max-width:760px){.li.tq{grid-template-columns:1fr}}@media(max-width:760px){.li.hs{grid-template-columns:1fr}}
 #lyt h2{font-size:clamp(26px,3.6vw,34px);line-height:1.2;font-weight:800;margin:4px 0 0}#lyt p{margin-block:4px 10px;color:var(--dim)}
 .dh{display:block;margin-top:3px;font-size:15px;line-height:1.45}.dh b{font-weight:400}.vd1 span,.vd1 i{white-space:pre-line}.vd1 i{display:block;font-style:normal;color:var(--dim)}.dh.vd1 span{color:var(--ink);font-size:16px}.sao{font-style:normal;color:#d32f2f;font-size:13px}.cds{margin-top:18px}
 .cd{background:var(--soft);border-radius:22px;padding:12px 18px 14px;margin-bottom:12px}.cd .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}.cd h3{font-size:21px;line-height:1.3;min-width:0}.cd h3 small{font-size:16px;font-weight:400;color:var(--dim)}.cd .bt{display:flex;gap:8px;flex:none}
