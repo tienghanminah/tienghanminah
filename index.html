@@ -1581,7 +1581,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
       }
       return { n, v };
     });
-    if (dich && TU[S.r]) h.push(khungC(cs[c][1]));
+    if (dich && TU[S.r]) h.push(duoi(cs[c][1]));
     return { g, s, tt, vd, dich, d, h: [...new Set(h)], o: cs[c][1].split("\n").map((l) => {
       const [n, k] = tachN(l);
       return { n, k };
@@ -1892,7 +1892,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     if (s.xong) return ketD();
     if (!s.cho && Date.now() > s.han + 1e3) return traD("");
     const n = s.q.length, x = mx(s.q[s.i]), sai = s.kq.filter((x2) => !x2.ok).length, z = s.cho;
-    B.innerHTML = `<div class="q"><div class="row"><span>Câu ${s.i + 1}/${n}</span><span class="g">Đúng ${s.kq.length - sai}, sai ${sai}</span><button id="nghi">Dừng</button></div><div class="pg"><i style="width:${s.i / n * 100}%"></i></div>${z ? '<i id="gio" hidden></i>' : '<div class="gio" id="gio"><b id="tg" role="timer"></b><span><i id="tgb"></i></span></div>'}${s.dung && !z ? '<div class="fb yes" style="margin:0 0 14px"><p><b>Đúng rồi!</b></p></div>' : ""}<div class="ask"><b class="cv">${esc(x.v)}</b><span>Dùng <span lang="ko">${esc(x.np)}</span> (${duoi(x.k)})</span>${z ? "" : `<span lang="ko" class="gy">${esc(khungC(x.k))}</span>`}</div>${z ? `<div class="fb no" role="status"><p><b>${z.a ? "Chưa đúng." : "Hết giờ."}</b> Đáp án: <b lang="ko">${esc(x.k)}</b> ${spk(x.k.replace(/\([^)]*\)/g, ""))}${z.a ? `<br>Em viết: <span lang="ko">${esc(z.a)}</span>` : ""}</p>${z.qua ? `<p><b>Em đã sai ${sai}/${n} câu, trên ${SAIMAX * 100}%. Em dịch lại từ câu 1 nhé.</b></p>` : ""}</div><div class="row"><button class="pri" id="td">${z.qua ? "Dịch lại từ câu 1" : s.i < n - 1 ? "Câu tiếp theo" : "Xem kết quả"}</button></div>` : `<form id="kf"><div class="row"><input type="text" id="ki" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ cả câu tiếng Hàn" aria-label="Gõ cả câu tiếng Hàn"></div><div class="row"><button class="pri">Trả lời</button></div></form>`}</div>`;
+    B.innerHTML = `<div class="q"><div class="row"><span>Câu ${s.i + 1}/${n}</span><span class="g">Đúng ${s.kq.length - sai}, sai ${sai}</span><button id="nghi">Dừng</button></div><div class="pg"><i style="width:${s.i / n * 100}%"></i></div>${z ? '<i id="gio" hidden></i>' : '<div class="gio" id="gio"><b id="tg" role="timer"></b><span><i id="tgb"></i></span></div>'}${s.dung && !z ? '<div class="fb yes" style="margin:0 0 14px"><p><b>Đúng rồi!</b></p></div>' : ""}<div class="ask"><b class="cv">${esc(x.v)}</b><span>Dùng <span lang="ko">${esc(x.np)}</span> (${duoi(x.k)})</span></div>${z ? `<div class="fb no" role="status"><p><b>${z.a ? "Chưa đúng." : "Hết giờ."}</b> Đáp án: <b lang="ko">${esc(x.k)}</b> ${spk(x.k.replace(/\([^)]*\)/g, ""))}${z.a ? `<br>Em viết: <span lang="ko">${esc(z.a)}</span>` : ""}</p>${z.qua ? `<p><b>Em đã sai ${sai}/${n} câu, trên ${SAIMAX * 100}%. Em dịch lại từ câu 1 nhé.</b></p>` : ""}</div><div class="row"><button class="pri" id="td">${z.qua ? "Dịch lại từ câu 1" : s.i < n - 1 ? "Câu tiếp theo" : "Xem kết quả"}</button></div>` : `<form id="kf"><div class="row"><input type="text" id="ki" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ cả câu tiếng Hàn" aria-label="Gõ cả câu tiếng Hàn"></div><div class="row"><button class="pri">Trả lời</button></div></form>`}</div>`;
     $("nghi").onclick = () => {
       clearInterval(dD);
       drop();
