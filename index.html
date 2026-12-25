@@ -2556,7 +2556,34 @@ ${khungNop(id)}
     const [a, j] = i.split("~"), x = M.get(a), c = x && cauD(x)[j];
     return c && { k: c[0], v: c[1], c, np: x.k, g: a };
   };
-  const khoD = () => S.r == "tu-kho" ? 0 : set("g").reduce((n, x) => n + cauD(x).length, 0), daD = {}, hanD = () => 90;
+  const khoD = () => S.r == "tu-kho" ? 0 : set("g").reduce((n, x) => n + cauD(x).length, 0), daD = {}, kieuD = (i) => {
+    var _a2, _b2;
+    return ((_b2 = (_a2 = S.s) == null ? void 0 : _a2.kl) == null ? void 0 : _b2[i]) || "t";
+  }, hanD = (i) => kieuD(i) == "t" ? 90 : 45;
+  const amD = (k) => k.replace(/[^가-힣]/g, "").length, hopD = (i) => {
+    const c = mx(i).c, r = [], n = c[0].split(" ").length;
+    if (!/[()]/.test(c[0])) {
+      if (c[4] == 1 && amD(c[2]) && amD(c[2]) < amD(c[0]) * 0.65) r.push("d");
+      if (n > 2 && n < 10 && !/[.?!]\s/.test(c[0])) r.push("x");
+    }
+    return r;
+  }, chiaD = (q) => {
+    const dem = { d: 0, x: 0, t: 0 }, o = {};
+    q.map((i) => [i, [...hopD(i), "t"]]).sort((a, b) => a[1].length - b[1].length).forEach(([i, h]) => {
+      const k = h.sort((a, b) => dem[a] - dem[b])[0];
+      dem[k]++;
+      o[i] = k;
+    });
+    return o;
+  }, tuX = (i) => {
+    const w = mx(i).k.split(" ").map((z2) => z2.replace(/[.?!]$/, ""));
+    let z = shuf(w.map((_, j) => j));
+    for (let v = 0; v < 9 && z.map((j) => w[j]).join() == w.join(); v++) z = shuf(z);
+    return z.map((j) => w[j]);
+  }, ghepD = (i, a) => {
+    const c = mx(i).c;
+    return a && c[0].slice(0, c[3]) + a + c[0].slice(c[3] + c[2].length);
+  };
   const bocD = () => {
     var _a2, _b2;
     const d = (_b2 = daD[_a2 = S.r]) != null ? _b2 : daD[_a2] = /* @__PURE__ */ new Set(), n = Math.min(SOCAU, khoD()), q = [], mo2 = (i) => d.has(i) ? 1 : 0;
@@ -2579,7 +2606,9 @@ ${khungNop(id)}
     s.cho = null;
     s.nghi = null;
     s.dr = "";
-    s.han = Date.now() + hanD(s.q[s.i]) * 1e3;
+    const i = s.q[s.i];
+    s.xs = kieuD(i) == "x" ? { t: tuX(i), p: [] } : null;
+    s.han = Date.now() + hanD(i) * 1e3;
     dichT();
   };
   function traD(a) {
@@ -2652,9 +2681,10 @@ ${khungNop(id)}
     const s = S.s, B2 = $("box");
     if (!s) {
       const n2 = Math.min(SOCAU, khoD()), d = DM[S.r + "-dg"];
-      B2.innerHTML = `<div class="q"><div class="fin"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-g"/></svg><div><h2>Kiểm tra ngữ pháp: dịch ${n2} câu</h2><p>Dịch Việt sang Hàn, dùng ngữ pháp của bài. Câu lấy từ ví dụ trong phần Ngữ pháp${khoD() > n2 ? `, mỗi lượt ${n2} câu trong ${khoD()} câu` : ""}.</p>${d ? `<p>Điểm lần trước: <b>${so(d.d)}</b>, cao nhất: <b>${so(d.c)}</b></p>` : ""}</div></div><p class="tip"><b>Luật:</b> phải viết giống câu ví dụ đã học, không tính dấu cách và dấu câu. Mỗi câu có 1 phút 30 giây. Sai thì xem đáp án rồi làm câu tiếp. Sai trên ${SAIMAX * 100}% số câu thì phải dịch lại từ câu 1. Không được dừng giữa chừng: thoát ra ngoài, sang ứng dụng khác, khóa màn hình hay bỏ máy không trả lời là bài kết thúc và tính điểm luôn, câu chưa làm tính là sai.</p><div class="row"><button class="pri" id="bdd">Bắt đầu dịch</button></div></div>`;
+      B2.innerHTML = `<div class="q"><div class="fin"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-g"/></svg><div><h2>Kiểm tra ngữ pháp: ${n2} câu</h2><p>Có ba kiểu câu xen kẽ: điền ngữ pháp vào chỗ trống, sắp xếp câu và dịch Việt sang Hàn. Câu lấy từ ví dụ trong phần Ngữ pháp${khoD() > n2 ? `, mỗi lượt ${n2} câu trong ${khoD()} câu` : ""}.</p>${d ? `<p>Điểm lần trước: <b>${so(d.d)}</b>, cao nhất: <b>${so(d.c)}</b></p>` : ""}</div></div><p class="tip"><b>Luật:</b> phải viết giống câu ví dụ đã học, không tính dấu cách và dấu câu. Điền chỗ trống và sắp xếp câu có 45 giây, dịch có 1 phút 30 giây. Sai thì xem đáp án rồi làm câu tiếp. Sai trên ${SAIMAX * 100}% số câu thì phải làm lại từ câu 1. Không được dừng giữa chừng: thoát ra ngoài, sang ứng dụng khác, khóa màn hình hay bỏ máy không trả lời là bài kết thúc và tính điểm luôn, câu chưa làm tính là sai.</p><div class="row"><button class="pri" id="bdd">Bắt đầu làm bài</button></div></div>`;
       $("bdd").onclick = () => {
-        S.s = { q: bocD(), i: 0, kq: [], lai: 0, t0: Date.now(), nop: Date.now().toString(36) + Math.random().toString(36).slice(2, 10), v: 0 };
+        const q0 = bocD();
+        S.s = { q: q0, kl: chiaD(q0), i: 0, kq: [], lai: 0, t0: Date.now(), nop: Date.now().toString(36) + Math.random().toString(36).slice(2, 10), v: 0 };
         cauMoi();
         scrollTo(0, $("kinds").offsetTop - 80);
       };
@@ -2669,8 +2699,8 @@ ${khungNop(id)}
       return;
     }
     if (!s.cho && Date.now() > s.han + 1e3) return traD("");
-    const n = s.q.length, x = mx(s.q[s.i]), sai = s.kq.filter((x2) => !x2.ok).length, z = s.cho;
-    B2.innerHTML = `<div class="q"><div class="row"><span>Câu ${s.i + 1}/${n}</span><span class="g">Đúng ${s.kq.length - sai}, sai ${sai}</span></div><div class="pg"><i style="width:${s.i / n * 100}%"></i></div>${z ? '<i id="gio" hidden></i>' : '<div class="gio" id="gio"><b id="tg" role="timer"></b><span><i id="tgb"></i></span></div>'}${s.dung && !z ? '<div class="fb yes" style="margin:0 0 14px"><p><b>Đúng rồi!</b></p></div>' : ""}<div class="ask"><b class="cv">${esc(x.v)}</b><span>Dùng <span lang="ko">${esc(x.np)}</span> (${duoi(x.k)})</span></div>${z ? `<div class="fb no" role="status"><p><b>${z.a ? "Chưa đúng." : "Hết giờ."}</b> Đáp án: <b lang="ko">${esc(x.k)}</b> ${spk(x.k.replace(/\([^)]*\)/g, ""))}${z.a ? `<br>Em viết: <span lang="ko">${esc(z.a)}</span>` : ""}</p>${z.qua ? `<p><b>Em đã sai ${sai}/${n} câu, trên ${SAIMAX * 100}%. Em dịch lại từ câu 1 nhé.</b></p>` : ""}</div><div class="row"><button class="pri" id="td">${z.qua ? "Dịch lại từ câu 1" : s.i < n - 1 ? "Câu tiếp theo" : "Xem kết quả"}</button></div>` : `<form id="kf"><div class="row"><input type="text" id="ki" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ cả câu tiếng Hàn" aria-label="Gõ cả câu tiếng Hàn"></div><div class="row"><button class="pri">Trả lời</button></div></form>`}</div>`;
+    const n = s.q.length, x = mx(s.q[s.i]), sai = s.kq.filter((x2) => !x2.ok).length, z = s.cho, kd = kieuD(s.q[s.i]), xs = kd == "x" ? s.xs : null, cauX = () => xs.p.map((j) => xs.t[j]).join(" ");
+    B2.innerHTML = `<div class="q"><div class="row"><span>Câu ${s.i + 1}/${n}</span><span class="g">Đúng ${s.kq.length - sai}, sai ${sai}</span></div><div class="pg"><i style="width:${s.i / n * 100}%"></i></div>${z ? '<i id="gio" hidden></i>' : '<div class="gio" id="gio"><b id="tg" role="timer"></b><span><i id="tgb"></i></span></div>'}${s.dung && !z ? '<div class="fb yes" style="margin:0 0 14px"><p><b>Đúng rồi!</b></p></div>' : ""}<div class="ask">${kd == "d" ? `<b class="cv" lang="ko">${esc(x.k.slice(0, x.c[3]))}<i class="cho"></i>${esc(x.k.slice(x.c[3] + x.c[2].length))}</b><span>${esc(x.v)}</span><span>Điền ngữ pháp vào chỗ trống</span>` : `<b class="cv">${esc(x.v)}</b><span>${kd == "x" ? `Sắp xếp các từ thành câu đúng` : `Dịch sang tiếng Hàn, dùng <span lang="ko">${esc(x.np)}</span> (${duoi(x.k)})`}</span>`}</div>${z ? `<div class="fb no" role="status"><p><b>${z.a ? "Chưa đúng." : "Hết giờ."}</b> Đáp án: <b lang="ko">${esc(x.k)}</b> ${spk(x.k.replace(/\([^)]*\)/g, ""))}${z.a ? `<br>Em viết: <span lang="ko">${esc(z.a)}</span>` : ""}</p>${z.qua ? `<p><b>Em đã sai ${sai}/${n} câu, trên ${SAIMAX * 100}%. Em làm lại từ câu 1 nhé.</b></p>` : ""}</div><div class="row"><button class="pri" id="td">${z.qua ? "Làm lại từ câu 1" : s.i < n - 1 ? "Câu tiếp theo" : "Xem kết quả"}</button></div>` : xs ? `<div class="chips t" lang="ko" aria-label="Câu của em">${xs.p.map((j, i) => `<button data-u="${i}">${esc(xs.t[j])}</button>`).join("")}</div><div class="chips" lang="ko">${xs.t.map((w, j) => xs.p.includes(j) ? "" : `<button data-j="${j}">${esc(w)}</button>`).join("")}</div><div class="row"><button class="pri" id="xg" ${xs.p.length < xs.t.length ? "disabled" : ""}>Trả lời</button></div>` : `<form id="kf"><div class="row"><input type="text" id="ki" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${kd == "d" ? "Gõ phần còn thiếu" : "Gõ cả câu tiếng Hàn"}" aria-label="${kd == "d" ? "Gõ phần còn thiếu" : "Gõ cả câu tiếng Hàn"}"></div><div class="row"><button class="pri">Trả lời</button></div></form>`}</div>`;
     if (z) {
       clearTimeout(hD);
       hD = setTimeout(() => {
@@ -2680,19 +2710,36 @@ ${khungNop(id)}
       $("td").focus({ preventScroll: true });
       return;
     }
-    const i = $("ki");
-    i.value = s.dr || "";
-    i.oninput = () => s.dr = i.value;
-    i.focus({ preventScroll: true });
-    $("kf").onsubmit = (e) => {
-      e.preventDefault();
-      const t = i.value.trim();
-      t ? traD(t) : i.focus();
-    };
+    if (xs) {
+      const ve = () => {
+        keep();
+        dichT();
+      };
+      $("box").querySelectorAll("[data-j]").forEach((b) => b.onclick = () => {
+        xs.p.push(+b.dataset.j);
+        ve();
+      });
+      $("box").querySelectorAll("[data-u]").forEach((b) => b.onclick = () => {
+        xs.p.splice(+b.dataset.u, 1);
+        ve();
+      });
+      $("xg").onclick = () => traD(cauX());
+    } else {
+      const i = $("ki");
+      i.value = s.dr || "";
+      i.oninput = () => s.dr = i.value;
+      i.focus({ preventScroll: true });
+      $("kf").onsubmit = (e) => {
+        e.preventDefault();
+        const t = i.value.trim();
+        t ? traD(kd == "d" ? ghepD(s.q[s.i], t) : t) : i.focus();
+      };
+    }
+    const hetG = () => xs ? cauX() : kd == "d" ? ghepD(s.q[s.i], (s.dr || "").trim()) : (s.dr || "").trim();
     const lau = hanD(s.q[s.i]), chay = () => {
       if (S.s !== s || !laD() || s.cho || s.xong || !$("tg")) return clearInterval(dD);
       const c = s.han - Date.now();
-      if (c <= 0) return traD((s.dr || "").trim());
+      if (c <= 0) return traD(hetG());
       $("tg").textContent = Math.ceil(c / 1e3) + " giây";
       $("tgb").style.width = c / lau / 10 + "%";
       $("gio").classList.toggle("gap", c <= 5e3);
@@ -2702,7 +2749,7 @@ ${khungNop(id)}
   }
   function ketD() {
     const s = S.s, n = s.q.length, sai = s.kq.filter((x) => !x.ok), het = !sai.length;
-    $("box").innerHTML = `<div class="q"><div class="fin">${het ? '<div class="cf" aria-hidden="true">' + Array.from({ length: 18 }, (_, i) => `<i style="left:${i * 5.6 + 2}%;background:${["#ffeaa3", "#ffb6d2", "#bff2dc", "#c2e3ff", "#cdb8ff"][i % 5]};animation-delay:${i % 6 * 0.12}s"></i>`).join("") + "</div>" : ""}<svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-${s.d >= 7 ? "m" : "buon"}"/></svg><div><p class="big">${so(s.d)}</p><p>${het ? `Em dịch đúng hết ${n} câu!` : `Đúng ${n - sai.length}/${n} câu`}</p>${loiB(s)}<p>${s.lai ? `Dịch lại từ câu 1: ${s.lai} lần` : "Không phải dịch lại lần nào"}</p><p>${tg(s.xong - s.t0)}</p></div></div>${baoD(s)}<div class="row"><button class="pri" id="lai">${khoD() > n ? "Lượt mới, câu khác" : "Kiểm tra lần nữa"}</button></div>
+    $("box").innerHTML = `<div class="q"><div class="fin">${het ? '<div class="cf" aria-hidden="true">' + Array.from({ length: 18 }, (_, i) => `<i style="left:${i * 5.6 + 2}%;background:${["#ffeaa3", "#ffb6d2", "#bff2dc", "#c2e3ff", "#cdb8ff"][i % 5]};animation-delay:${i % 6 * 0.12}s"></i>`).join("") + "</div>" : ""}<svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-${s.d >= 7 ? "m" : "buon"}"/></svg><div><p class="big">${so(s.d)}</p><p>${het ? `Em làm đúng hết ${n} câu!` : `Đúng ${n - sai.length}/${n} câu`}</p>${loiB(s)}<p>${s.lai ? `Làm lại từ câu 1: ${s.lai} lần` : "Không phải làm lại lần nào"}</p><p>${tg(s.xong - s.t0)}</p></div></div>${baoD(s)}<div class="row"><button class="pri" id="lai">${khoD() > n ? "Lượt mới, câu khác" : "Kiểm tra lần nữa"}</button></div>
  ${sai.length ? `<h2>Câu cần ôn lại</h2>${sai.map((z) => {
       const x = mx(z.i);
       return `<div class="li"><div lang="ko"><b>${esc(x.k)}</b><small>${esc(x.np)}</small></div><div>${esc(x.v)}<small>${z.a ? `Em viết: <span lang="ko">${esc(z.a)}</span>` : z.bo ? "Chưa làm" : "Hết giờ"}</small></div><div class="bt">${spk(x.k.replace(/\([^)]*\)/g, ""))}</div></div>`;
@@ -3957,7 +4004,7 @@ ${khungNop(id)}
     const nh = [...nhm];
     const co = new Set(gi.map((g) => g.id)), cq = CO.muc.filter((b) => b.q == TC.q), bo = cq[0].bo, cb = CO.muc.filter((b) => b.bo == bo), tq = cq.filter((b) => !co.has(b.id)).length, tb = cb.filter((b) => !co.has(b.id)).length;
     const kl = (_b2 = CO.khoa) == null ? void 0 : _b2.includes(TC.lop);
-    return `${veML()}${CO.khoa ? `<section class="kl ${kl ? "bat" : ""}"><div><h2>${kl ? "🔒 Đang khóa bài theo thứ tự" : "Khóa bài theo thứ tự"}</h2><p>${kl ? `Học sinh lớp ${esc(TC.lop)} phải qua bài trước mới mở được bài sau.` : `Lớp ${esc(TC.lop)} đang mở hết các bài đã giao.`} Bài sau tự mở khi bài trước đạt từ 90% ở cả kiểm tra từ vựng và kiểm tra dịch ngữ pháp. Chỉ áp dụng cho SNU và Tổng Hợp, tính riêng từng quyển.</p></div><button class="${kl ? "" : "pri"}" id="kl">${kl ? "Tắt khóa" : "Bật khóa cho lớp này"}</button></section>` : ""}<h2>Bài đang giao cho lớp ${esc(TC.lop)}</h2>${gi.length ? `<div class="row" style="margin-bottom:10px"><button id="bhA" ${gi.some((g) => g.han) ? "" : "disabled"}>${gi.some((g) => g.han) ? `Bỏ hạn tất cả (${gi.filter((g) => g.han).length} bài)` : "Chưa bài nào có hạn"}</button><button id="bgA">Bỏ giao tất cả (${gi.length} bài)</button></div>` : ""}${gi.length ? nh.map(([q, ds]) => {
+    return `${veML()}${CO.khoa ? `<section class="kl ${kl ? "bat" : ""}"><div><h2>${kl ? "🔒 Đang khóa bài theo thứ tự" : "Khóa bài theo thứ tự"}</h2><p>${kl ? `Học sinh lớp ${esc(TC.lop)} phải qua bài trước mới mở được bài sau.` : `Lớp ${esc(TC.lop)} đang mở hết các bài đã giao.`} Bài sau tự mở khi bài trước đạt từ 90% ở cả kiểm tra từ vựng và kiểm tra ngữ pháp. Chỉ áp dụng cho SNU và Tổng Hợp, tính riêng từng quyển.</p></div><button class="${kl ? "" : "pri"}" id="kl">${kl ? "Tắt khóa" : "Bật khóa cho lớp này"}</button></section>` : ""}<h2>Bài đang giao cho lớp ${esc(TC.lop)}</h2>${gi.length ? `<div class="row" style="margin-bottom:10px"><button id="bhA" ${gi.some((g) => g.han) ? "" : "disabled"}>${gi.some((g) => g.han) ? `Bỏ hạn tất cả (${gi.filter((g) => g.han).length} bài)` : "Chưa bài nào có hạn"}</button><button id="bgA">Bỏ giao tất cả (${gi.length} bài)</button></div>` : ""}${gi.length ? nh.map(([q, ds]) => {
       var _a3;
       return `<details class="nq" data-nq="${esc(q)}" ${((_a3 = TC.nq) != null ? _a3 : nh.length == 1 ? nh[0][0] : TC.q) == q ? "open" : ""}><summary>${esc(q)} <small>${ds.length} bài${ds.some((g) => g.han) ? ", " + ds.filter((g) => g.han).length + " bài có hạn" : ""}</small></summary>${ds.map((g) => {
         const b = CO.muc.find((b2) => b2.id == g.id);
