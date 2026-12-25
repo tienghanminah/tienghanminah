@@ -1527,7 +1527,7 @@ ${x.pa ? `<h3>Phát âm</h3><p class="df">${esc(x.pa)}</p>` : ""}${x.nt ? `<p cl
     const s = S.s, all = tapT().length, con = conT().length, bang = `<p>${tuT() ? "Đã thuộc" : "Đã qua kiểm tra"} <b>${all - con}/${all}</b> ${donT()}.</p><span class="bar" style="display:block"><i style="width:${(all - con) / all * 100}%"></i></span>`;
     if (!s) {
       const n2 = Math.min(SET, con);
-      $("box").innerHTML = `${chonT()}${mucT()}<div class="q"><div class="fin"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-${con ? "g" : "m"}"/></svg><div><h2>${con ? `Kiểm tra ${n2} ${donT()}` : `Em đã qua hết ${all} ${donT()}!`}</h2>${con ? `<p>${S.tk == "g" ? "Chọn đáp án, mỗi câu 20 giây." : "Chọn đáp án mỗi câu 20 giây, gõ từ mỗi câu 30 giây."}</p>` : ""}${bang}</div></div>${con ? `<p class="tip"><b>Luật:</b> trả lời đúng thì ${donT()} đó tính là đã thuộc. Sai hoặc hết giờ thì về câu 1. Thoát ra giữa chừng hay bỏ máy không trả lời là bài kết thúc và tính kết quả luôn. Khi làm lại, ${donT()} đã thuộc không hỏi nữa mà thay bằng ${donT()} mới.</p>` : ""}<div class="row">${con ? '<button class="pri" id="bd">Bắt đầu làm bài</button>' : tuT() ? '<button id="xoa">Kiểm tra lại từ đầu</button>' : ""}</div></div>`;
+      $("box").innerHTML = `${chonT()}${mucT()}<div class="q"><div class="fin"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-${con ? "g" : "m"}"/></svg><div><h2>${con ? `Kiểm tra ${n2} ${donT()}` : `Em đã qua hết ${all} ${donT()}!`}</h2>${con ? `<p>${S.tk == "g" ? "Chọn đáp án, mỗi câu 20 giây." : "Chọn đáp án mỗi câu 20 giây, gõ từ mỗi câu 45 giây."}</p>` : ""}${bang}</div></div>${con ? `<p class="tip"><b>Luật:</b> trả lời đúng thì ${donT()} đó tính là đã thuộc. Sai hoặc hết giờ thì về câu 1. Thoát ra giữa chừng hay bỏ máy không trả lời là bài kết thúc và tính kết quả luôn. Khi làm lại, ${donT()} đã thuộc không hỏi nữa mà thay bằng ${donT()} mới.</p>` : ""}<div class="row">${con ? '<button class="pri" id="bd">Bắt đầu làm bài</button>' : tuT() ? '<button id="xoa">Kiểm tra lại từ đầu</button>' : ""}</div></div>`;
       nutT();
       if (con) $("bd").onclick = () => moiT();
       else if ($("xoa")) $("xoa").onclick = (e) => {
@@ -2556,7 +2556,7 @@ ${khungNop(id)}
     const [a, j] = i.split("~"), x = M.get(a), c = x && cauD(x)[j];
     return c && { k: c[0], v: c[1], c, np: x.k, g: a };
   };
-  const khoD = () => S.r == "tu-kho" ? 0 : set("g").reduce((n, x) => n + cauD(x).length, 0), daD = {}, hanD = (q) => Math.max(45, Math.min(120, Math.round(20 + amt(mx(q).k) * 2.5)));
+  const khoD = () => S.r == "tu-kho" ? 0 : set("g").reduce((n, x) => n + cauD(x).length, 0), daD = {}, hanD = () => 90;
   const bocD = () => {
     var _a2, _b2;
     const d = (_b2 = daD[_a2 = S.r]) != null ? _b2 : daD[_a2] = /* @__PURE__ */ new Set(), n = Math.min(SOCAU, khoD()), q = [], mo2 = (i) => d.has(i) ? 1 : 0;
@@ -2652,7 +2652,7 @@ ${khungNop(id)}
     const s = S.s, B2 = $("box");
     if (!s) {
       const n2 = Math.min(SOCAU, khoD()), d = DM[S.r + "-dg"];
-      B2.innerHTML = `<div class="q"><div class="fin"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-g"/></svg><div><h2>Kiểm tra ngữ pháp: dịch ${n2} câu</h2><p>Dịch Việt sang Hàn, dùng ngữ pháp của bài. Câu lấy từ ví dụ trong phần Ngữ pháp${khoD() > n2 ? `, mỗi lượt ${n2} câu trong ${khoD()} câu` : ""}.</p>${d ? `<p>Điểm lần trước: <b>${so(d.d)}</b>, cao nhất: <b>${so(d.c)}</b></p>` : ""}</div></div><p class="tip"><b>Luật:</b> phải viết giống câu ví dụ đã học, không tính dấu cách và dấu câu. Mỗi câu có 45 giây trở lên. Sai thì xem đáp án rồi làm câu tiếp. Sai trên ${SAIMAX * 100}% số câu thì phải dịch lại từ câu 1. Không được dừng giữa chừng: thoát ra ngoài, sang ứng dụng khác, khóa màn hình hay bỏ máy không trả lời là bài kết thúc và tính điểm luôn, câu chưa làm tính là sai.</p><div class="row"><button class="pri" id="bdd">Bắt đầu dịch</button></div></div>`;
+      B2.innerHTML = `<div class="q"><div class="fin"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-g"/></svg><div><h2>Kiểm tra ngữ pháp: dịch ${n2} câu</h2><p>Dịch Việt sang Hàn, dùng ngữ pháp của bài. Câu lấy từ ví dụ trong phần Ngữ pháp${khoD() > n2 ? `, mỗi lượt ${n2} câu trong ${khoD()} câu` : ""}.</p>${d ? `<p>Điểm lần trước: <b>${so(d.d)}</b>, cao nhất: <b>${so(d.c)}</b></p>` : ""}</div></div><p class="tip"><b>Luật:</b> phải viết giống câu ví dụ đã học, không tính dấu cách và dấu câu. Mỗi câu có 1 phút 30 giây. Sai thì xem đáp án rồi làm câu tiếp. Sai trên ${SAIMAX * 100}% số câu thì phải dịch lại từ câu 1. Không được dừng giữa chừng: thoát ra ngoài, sang ứng dụng khác, khóa màn hình hay bỏ máy không trả lời là bài kết thúc và tính điểm luôn, câu chưa làm tính là sai.</p><div class="row"><button class="pri" id="bdd">Bắt đầu dịch</button></div></div>`;
       $("bdd").onclick = () => {
         S.s = { q: bocD(), i: 0, kq: [], lai: 0, t0: Date.now(), nop: Date.now().toString(36) + Math.random().toString(36).slice(2, 10), v: 0 };
         cauMoi();
@@ -2724,7 +2724,7 @@ ${khungNop(id)}
     return (t > 59 ? Math.floor(t / 60) + " phút " : "") + t % 60 + " giây";
   };
   const han = (l) => l.han ? ` Hạn nộp: ${ngv(l.han)}${l.han < NAY ? ", bài nộp bây giờ sẽ ghi là trễ" : ""}.` : "";
-  const GIAY = (q) => q.ty ? 30 : 20, amt = (k) => k.replace(/\([^)]*\)/g, "").replace(/[^가-힣]/g, "").length;
+  const GIAY = (q) => q.ty ? 45 : 20, amt = (k) => k.replace(/\([^)]*\)/g, "").replace(/[^가-힣]/g, "").length;
   const daiK = (x) => /^thth/.test(x.id) && (/[.?!]\s*$/.test(x.k) || /\(\s*…?\s*\)/.test(x.k) || amt(x.k) > 8 || amt(x.k) > 5 && x.k.trim().split(/\s+/).length > 2), soC = (v) => Math.max(Math.ceil(v.length / 2), v.filter(daiK).length);
   const plan = () => {
     const v = shuf(set("v")), m = soC(v), nang = (x) => daiK(x) ? 2 : amt(x.k) > 10 ? 1 : 0, a = [...v].sort((x, y) => nang(y) - nang(x));
@@ -2813,7 +2813,7 @@ ${khungNop(id)}
     if (!s) {
       const n2 = set("v").length, m = soC(set("v")), d = DM[S.r];
       if (!n2) return $("box").innerHTML = '<p class="row">Chưa có từ vựng nào ở đây để kiểm tra.</p>';
-      $("box").innerHTML = `<div class="q"><div class="fin"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-g"/></svg><div><h2>Kiểm tra ${n2} từ</h2><p>${m} câu Hàn sang Việt, chọn đáp án, mỗi câu 20 giây.</p>${n2 > m ? `<p>${n2 - m} câu Việt sang Hàn, gõ từ, mỗi câu 30 giây.</p>` : ""}${d ? `<p>Điểm lần trước: <b>${so(d.d)}</b>, cao nhất: <b>${so(d.c)}</b></p>` : ""}</div></div><p class="tip"><b>Luật:</b> trả lời đúng thì qua câu mới ngay. Sai hoặc hết giờ thì tự về câu 1 và các câu được xáo lại. Đúng liên tiếp hết ${n2} câu là được 10 điểm.</p><p class="tip"><b>Không được dừng giữa chừng:</b> thoát ra ngoài, sang ứng dụng khác, khóa màn hình hay bỏ máy không trả lời là bài kết thúc và tính điểm luôn. Muốn điểm cao hơn thì làm lại từ câu 1.</p><p style="margin-top:14px">${ME.co ? `<span data-tk>${loiTK()}</span> Kết quả này không ghi vào phần Kết quả của lớp.` : "Điểm và các từ sai được tự động gửi cho cô trong lúc em làm." + han(bai(S.r))}</p><div class="row"><button class="pri" id="bd">Bắt đầu làm bài</button></div></div>`;
+      $("box").innerHTML = `<div class="q"><div class="fin"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-g"/></svg><div><h2>Kiểm tra ${n2} từ</h2><p>${m} câu Hàn sang Việt, chọn đáp án, mỗi câu 20 giây.</p>${n2 > m ? `<p>${n2 - m} câu Việt sang Hàn, gõ từ, mỗi câu 45 giây.</p>` : ""}${d ? `<p>Điểm lần trước: <b>${so(d.d)}</b>, cao nhất: <b>${so(d.c)}</b></p>` : ""}</div></div><p class="tip"><b>Luật:</b> trả lời đúng thì qua câu mới ngay. Sai hoặc hết giờ thì tự về câu 1 và các câu được xáo lại. Đúng liên tiếp hết ${n2} câu là được 10 điểm.</p><p class="tip"><b>Không được dừng giữa chừng:</b> thoát ra ngoài, sang ứng dụng khác, khóa màn hình hay bỏ máy không trả lời là bài kết thúc và tính điểm luôn. Muốn điểm cao hơn thì làm lại từ câu 1.</p><p style="margin-top:14px">${ME.co ? `<span data-tk>${loiTK()}</span> Kết quả này không ghi vào phần Kết quả của lớp.` : "Điểm và các từ sai được tự động gửi cho cô trong lúc em làm." + han(bai(S.r))}</p><div class="row"><button class="pri" id="bd">Bắt đầu làm bài</button></div></div>`;
       $("bd").onclick = () => {
         S.s = { q: plan(), i: 0, cur: [], best: [], sai: {}, lai: 0, t0: Date.now(), nop: Date.now().toString(36) + Math.random().toString(36).slice(2, 10), v: 0 };
         vaoCau();
