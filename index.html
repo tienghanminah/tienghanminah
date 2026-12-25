@@ -90,10 +90,10 @@ svg.sao{position:absolute;z-index:2;right:-6px;top:-8px;width:38px;height:38px;p
 .bks button{position:relative;height:150px;border:0;border-radius:12px 12px 0 0;color:var(--tx);padding:12px 4px 10px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;box-shadow:inset 7px 0 #3b2a6b1c;transition:transform .15s}
 .bks button:hover{transform:translateY(-8px)}.bks b{font-size:clamp(20px,2.4vw,28px);font-weight:800;line-height:1}.bks svg{width:min(60px,80%)}.bks small{font-size:13px;font-weight:500;text-align:center;line-height:1.2}
 .c0{background:#d3c0ff}.c1{background:#ffc6dc}.c2{background:#bcdcff}.bks .alt{height:138px;filter:brightness(1.05)}
-.bks.few{grid-template-columns:repeat(auto-fill,minmax(130px,170px));gap:0 14px}.bks.few b{font-size:22px;text-align:center}@media(min-width:761px){.bks.few:has(:nth-child(5)){grid-template-columns:repeat(6,minmax(0,170px))}}
+.bks.few{grid-template-columns:repeat(auto-fill,minmax(130px,170px));gap:0 14px}.bks.few b{font-size:22px;text-align:center}@media(min-width:761px){.bks.few:has(>:nth-child(5)){grid-template-columns:repeat(6,minmax(0,170px))}}
 .lv{display:grid;grid-template-columns:repeat(3,1fr);color:var(--dim);font-size:14px;padding:6px 16px;text-align:center}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;margin:0;padding:0}.steps li{background:var(--soft);border-radius:22px;padding:14px 18px 18px}.steps svg{width:76px;height:84px;display:block;margin-bottom:6px}.steps b{display:block;font-size:21px;line-height:1.2;margin-bottom:4px}
-@media(max-width:760px){.bks{grid-template-columns:repeat(6,minmax(0,1fr));gap:0 6px;padding:20px 10px 14px;background:linear-gradient(var(--m15),var(--m15)) 0 139px/100% 12px no-repeat,linear-gradient(var(--m4) calc(100% - 14px),var(--m15) 0)}.bks button{height:118px}.bks .alt{height:108px}.bks button:nth-child(n+7){margin-top:32px}.bks.few{grid-template-columns:1fr 1fr;background:linear-gradient(var(--m4) calc(100% - 14px),var(--m15) 0)}.bks.few:has(:nth-child(3)){background:linear-gradient(var(--m15),var(--m15)) 0 139px/100% 12px no-repeat,linear-gradient(var(--m15),var(--m15)) 0 289px/100% 12px no-repeat,linear-gradient(var(--m4) calc(100% - 14px),var(--m15) 0)}.bks.few button:nth-child(n+3){margin-top:32px}.lv{display:none}.bks small{font-size:0}.steps{grid-template-columns:1fr 1fr}.shelf .hd button{margin-left:0}}
+@media(max-width:760px){.bks{grid-template-columns:repeat(6,minmax(0,1fr));gap:0 6px;padding:20px 10px 14px;background:linear-gradient(var(--m15),var(--m15)) 0 139px/100% 12px no-repeat,linear-gradient(var(--m4) calc(100% - 14px),var(--m15) 0)}.bks button{height:118px}.bks .alt{height:108px}.bks button:nth-child(n+7){margin-top:32px}.bks.few{grid-template-columns:1fr 1fr;background:linear-gradient(var(--m4) calc(100% - 14px),var(--m15) 0)}.bks.few:has(>:nth-child(3)){background:linear-gradient(var(--m15),var(--m15)) 0 139px/100% 12px no-repeat,linear-gradient(var(--m15),var(--m15)) 0 289px/100% 12px no-repeat,linear-gradient(var(--m4) calc(100% - 14px),var(--m15) 0)}.bks.few button:nth-child(n+3){margin-top:32px}.lv{display:none}.bks small{font-size:0}.steps{grid-template-columns:1fr 1fr}.shelf .hd button{margin-left:0}}
 </style>
 <section id="cho"><p class="row">Đang tải…</p></section><section id="cua" hidden><div class="hn1"><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-o"/></svg><div><small>Câu tiếng Hàn hôm nay</small><p lang="ko" id="hnk"></p><p id="hnv"></p></div></div><div id="hnc"></div></section><section id="home" hidden></section><section id="co" hidden></section><template id="cach"><h2 class="t">Cách ôn một bài cho nhớ lâu</h2><ol class="steps"><li><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-g"/></svg><b>Đọc danh sách</b>Xem từ, phiên âm và nghĩa. Bấm Che nghĩa để tự kiểm tra.</li><li><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-o"/></svg><b>Lật thẻ</b>Từ chưa thuộc sẽ quay lại cho đến khi em nhớ.</li><li><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-s"/></svg><b>Làm bài</b>Trắc nghiệm, ghép đôi, gõ từ, sắp xếp câu, bài tập ngữ pháp. Cuối cùng làm Kiểm tra, sai là về câu 1.</li><li><svg viewBox="0 0 210 230" aria-hidden="true"><use href="#nv-n"/></svg><b>Ôn từ sai</b>Từ làm sai tự vào mục Chưa thuộc. Hôm sau mở lại để ôn.</li></ol></template>
 <style>
@@ -431,6 +431,8 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
     S.r = "";
     LUYEN = {};
     MUCK = null;
+    DLB = null;
+    DLT = [];
     CT = [];
     UT = [];
     LT = [];
@@ -649,11 +651,24 @@ window.onerror=function(m,u,d){if(window.daChay)return;var c=document.getElement
       noiTra();
     }
   }
+  const DUB = { snu: [/^\d[AB]$/, 102, "SNU Korean+"], thth: [/^thth/, 90, "Tiếng Hàn Tổng Hợp"], topik: [/^top(doc|nghe)$/, 49, "TOPIK II Lý thuyết"] };
+  function thieuCo() {
+    const m = [], q = SACH.flatMap((s) => s.q);
+    if (!CO.luyen) m.push("<b>Ôn luyện TOPIK II, TOPIK I, Viết:</b> máy chủ đang chạy mã cũ. Cô dán lại 2-Code.txt vào file Code.gs rồi triển khai phiên bản mới.");
+    if (!MUCK) m.push("<b>" + (CO.luyen ? "Ôn luyện TOPIK II, TOPIK I, Viết:</b> chưa" : "Dữ liệu luyện thi:</b> cũng cần") + " có dữ liệu trên GitHub. Cô tải 10 file <b>hoc-1.bin</b> đến <b>hoc-10.bin</b> lên GitHub, cạnh file index.html.");
+    if (MUCK && DLT.length) m.push(`<b>Dữ liệu luyện thi:</b> trên GitHub còn thiếu file ${DLT.map((i) => "hoc-" + i + ".bin").join(", ")}.`);
+    for (const k in DUB) {
+      const [r, n, t] = DUB[k], c = q.filter((x) => r.test(x.id)).reduce((a, x) => a + x.bai.length, 0);
+      if (c < n) m.push(`<b>${t}:</b> bảng tính mới có ${c}/${n} bài. Cô chép thêm trang dữ liệu từ file 5-Them-Du-Lieu vào bảng tính.`);
+    }
+    return m.length ? `<div class="fb cl" id="thieu" role="status" style="margin-bottom:18px"><p><b>Còn phần chưa được đưa lên:</b></p>${m.map((x) => `<p>${x}</p>`).join("")}<p>Xong là tự hiện ở đây, cô không phải giao cho tài khoản của mình.</p></div>` : "";
+  }
   function baiCo() {
     $("lt").textContent = "Các bài học";
     $("lt").lang = "vi";
     $("ls").innerHTML = `Mọi bài đều mở, cô làm được hết như học sinh. <span data-tk>${loiTK()}</span>`;
     keSach();
+    $("home").insertAdjacentHTML("afterbegin", thieuCo());
     const n = hards().length;
     if (n) $("home").insertAdjacentHTML("afterbegin", `<div class="row"><button data-go="tu-kho">Ôn từ chưa thuộc (${n})</button></div>`);
   }
@@ -3117,7 +3132,8 @@ ${khungNop(id)}
     }
   });
   let LUYEN = {}, CT = [], UT = [], LT = [], BT0 = [], MUCK = null;
-  const KHO = /github\.io$|^localhost$/.test(location.hostname) && !((_g = self.google) == null ? void 0 : _g.script) ? "kho/" : "https://tienghanminah.github.io/kho/";
+  const KHO = /github\.io$|^localhost$/.test(location.hostname) && !((_g = self.google) == null ? void 0 : _g.script) ? "kho/" : "https://tienghanminah.github.io/tienghanminah/kho/";
+  let KDIR = KHO;
   const PHL = [["o2", "Ôn luyện TOPIK II", "ondoc"], ["o1", "TOPIK I", "ondoc1"], ["v", "Viết TOPIK II", "viet"]], PHQ = { ondoc: "o2", onnghe: "o2", topdoc2: "o2", topnghe2: "o2", ondoc1: "o1", onnghe1: "o1", topdoc1: "o1", topnghe1: "o1", viet: "v" };
   const B = (b) => BT0.find((x) => x.id == b), bLu = (k) => String(k || "").split("-")[0], mLu = (k) => !!LUYEN[PHQ[bLu(k)]] && !!MUCK, luB = (k) => mLu(k) && /^(on|viet)/.test(k) && LT.some((l) => l.b + "-" + l.l == k);
   function bung(s) {
@@ -3212,15 +3228,47 @@ ${khungNop(id)}
     return o.subarray(0, q);
   }
   const b64 = (t) => Uint8Array.from(atob(t), (c) => c.charCodeAt(0)), GOI = {}, CHIA = {};
+  let DLB = null, DLT = [];
+  const DLC = {};
+  const khuc = async (u, o, n, m) => {
+    if (DLC[u]) return DLC[u].subarray(o, o + n);
+    let r;
+    try {
+      r = await fetch(u, { headers: { Range: `bytes=${o}-${o + n - 1}` }, ...m });
+    } catch {
+      r = await fetch(u, m);
+    }
+    if (!r.ok) throw 0;
+    const a = new Uint8Array(await r.arrayBuffer());
+    if (r.status == 206) return a;
+    DLC[u] = a;
+    return a.subarray(o, o + n);
+  };
+  async function moDL(d) {
+    const a = await khuc(d + "hoc-1.bin", 0, 12e4, { cache: "no-cache" }), n = +new TextDecoder().decode(a.subarray(0, 10));
+    if (!n) throw 0;
+    const j = JSON.parse(new TextDecoder().decode(a.subarray(10, 10 + n)));
+    DLB = j.v;
+    MUCK = j.muc;
+    KDIR = d;
+    MUCK.ban = j.ban;
+    if (ME == null ? void 0 : ME.co) DLT = (await Promise.all([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => fetch(`${d}hoc-${i}.bin`, { method: "HEAD", cache: "no-cache" }).then((r) => r.ok ? 0 : i, () => 0)))).filter(Boolean);
+  }
   const layGoi = (i) => {
     var _a2;
     return (_a2 = GOI[i]) != null ? _a2 : GOI[i] = (async () => {
       var _a3;
       const [f, p] = MUCK.p[i], k = LUYEN[p];
       if (!k) throw 0;
-      const r = await fetch(KHO + f);
-      if (!r.ok) throw 0;
-      const a = new Uint8Array(await r.arrayBuffer());
+      let a;
+      if (DLB) {
+        const [s, o, n] = DLB[i];
+        a = await khuc(`${KDIR}hoc-${s}.bin?v=${MUCK.ban}`, o, n);
+      } else {
+        const r = await fetch(KDIR + f);
+        if (!r.ok) throw 0;
+        a = new Uint8Array(await r.arrayBuffer());
+      }
       const c = await ((_a3 = CHIA[p]) != null ? _a3 : CHIA[p] = crypto.subtle.importKey("raw", b64(k), "AES-GCM", false, ["decrypt"])), g = new Uint8Array(await crypto.subtle.decrypt({ name: "AES-GCM", iv: a.subarray(0, 12) }, c, a.subarray(12)));
       return JSON.parse(new TextDecoder().decode(bung(g)));
     })().catch((e) => {
@@ -3255,13 +3303,21 @@ ${khungNop(id)}
     BT0 = [];
     if (!Object.keys(LUYEN).length) return;
     if (!MUCK) try {
-      const r = await fetch(KHO + "muc.json");
-      if (!r.ok) throw 0;
-      MUCK = await r.json();
+      await moDL(KHO.replace("kho/", ""));
     } catch {
-      MUCK = null;
-      return;
     }
+    for (const d of [KHO.replace("kho/", ""), KHO]) {
+      if (MUCK) break;
+      try {
+        const r = await fetch(d + "muc.json");
+        if (r.ok) {
+          MUCK = await r.json();
+          KDIR = d;
+        }
+      } catch {
+      }
+    }
+    if (!MUCK) return;
     CT = MUCK.ct;
     UT = CT.flatMap((c) => c.units);
     LT = CT.flatMap((c) => c.lessons);
@@ -3296,7 +3352,7 @@ ${khungNop(id)}
       var _a2;
       return `<button class="c${(_a2 = b.c) != null ? _a2 : i % 3} ${i % 2 ? "alt" : ""}" data-go="@${b.id}" aria-label="${esc(b.bia || b.name)}"><b>${esc(b.bia || b.name)}</b>${matS(MATQ.indexOf(b.id))}${icS(b.id, i)}<small>${UT.filter((u) => u.b == b.id).length} ${b.id == "viet" ? "câu" : "dạng"}</small></button>`;
     }).join("")}</div></div>`;
-  }).join("") : Object.keys(LUYEN).length ? '<p class="row">Chưa tải được phần luyện thi. Em kiểm tra mạng rồi tải lại trang nhé.</p>' : "";
+  }).join("") : Object.keys(LUYEN).length && !(ME == null ? void 0 : ME.co) ? '<p class="row">Chưa tải được phần luyện thi. Em kiểm tra mạng rồi tải lại trang nhé.</p>' : "";
   const nutH = ([k, ten]) => {
     const l = bai(k);
     if (!l) return "";
@@ -3995,7 +4051,7 @@ details.vn{padding-block:8px;margin-top:10px}.vn summary,.vnh summary,.vgo summa
 #vta{width:100%;font:inherit;font-size:18px;line-height:1.8;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px 18px;resize:vertical;margin-top:14px}#vta:focus-visible{outline:3px solid var(--ot);outline-offset:2px}.vsl{justify-content:flex-start;gap:4px 14px;margin:4px 0 12px}.vsl span{color:var(--dim)}.vsl .du{color:var(--good)}
 #vm{margin-top:24px;scroll-margin-top:80px}.vmau{margin-top:12px;background:var(--soft);border-radius:18px;padding:14px 18px}.vmau p[lang],.vmau[lang] p{font-size:18px;line-height:1.9}#box:has(.vds) .q{max-width:none}.vmau .kht{text-align:left;margin-top:14px;font-weight:700;color:var(--ot)}.vmau .kht:first-child{margin-top:0}.vvi{color:var(--dim);margin-top:6px}
 .k1{color:var(--ot);font-weight:700}.k2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;font-weight:700}.k3{color:var(--m22);font-weight:700}.che [lang] [class^=k]:not(.mo){color:transparent!important;background:var(--line);border-radius:6px;text-decoration:none;cursor:pointer}.vtsau{margin-top:22px}
-#lh{scroll-margin-top:70px}@media(max-width:760px){.bks.few:has(:nth-child(5)) b{font-size:clamp(13px,3.9vw,20px);white-space:normal;line-height:1.1}.bks.few:has(:nth-child(5)){gap:0 5px;background:linear-gradient(var(--m4) calc(100% - 12px),var(--m15) 0);padding-bottom:12px;padding-inline:8px;grid-template-columns:repeat(5,minmax(0,1fr))}}@media(max-width:640px){.vthu{padding:12px 14px;font-size:17px}.vo input{width:min(13em,100% - 26px)}}</style>
+#lh{scroll-margin-top:70px}@media(max-width:760px){.bks.few b{white-space:normal;line-height:1.1;font-size:clamp(14px,4.7vw,20px)}.bks.few:has(>:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr));gap:0 8px}.bks.few:has(>:nth-child(5)) b{font-size:clamp(14px,4.4vw,20px)}.bks.few:has(>:nth-child(5))>:nth-child(3){margin-top:0}}@media(max-width:640px){.vthu{padding:12px 14px;font-size:17px}.vo input{width:min(13em,100% - 26px)}}</style>
 <style>/* bài viết */
 del{color:var(--m23);background:var(--m24);text-decoration-thickness:2px;border-radius:5px;padding:0 3px}ins{color:var(--m25);background:var(--m26);text-decoration:none;font-weight:700;border-radius:5px;padding:0 3px}
 .ssv{white-space:pre-wrap;line-height:1.9}.nopv{margin-top:14px}.nopv .fb{margin:0 0 12px}.nxc{white-space:pre-line;margin-top:6px}.tra+.tra{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}#cvb h3{margin:20px 0 8px;font-size:19px}#cvb h3 small{font-weight:400;font-size:15px;color:var(--dim)}#cvb textarea{max-width:none;line-height:1.8}#cs{font-size:18px!important}#cd{min-height:46px;border:2px solid var(--line);border-radius:16px;background:var(--card);padding:8px 14px;font-size:16px}#cvb label{display:block;margin:18px 0 6px;font-weight:700}#home .q.vn{max-width:none}
